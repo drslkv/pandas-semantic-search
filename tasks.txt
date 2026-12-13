@@ -1,0 +1,160 @@
+merge,D.merge|Attach customer addresses to orders using customer_id in both tables
+merge_asof|!Match each trade with the last quote before it, even when timestamps differ
+merge_ordered|=merge_ordered fill_method for two calendars
+D.join|Bring several indexed frames into one DataFrame using a list of other frames
+concat|Put the twelve monthly tables underneath one another
+D.align|!Give both frames matching axes and return the pair
+D.combine_first|Use the backup frame wherever the main table has holes, keeping the union of axes
+D.update|=DataFrame.update overwrite False in place
+pivot,D.pivot|!Turn city names into columns when each city and date pair occurs once without aggregation
+pivot_table,D.pivot_table|Summarize repeated sales by region and month in a spreadsheet grid using averages
+melt,D.melt|Keep employee ID but gather Jan and Feb columns into variable and value fields
+wide_to_long|=wide_to_long stubnames with numeric suffixes
+D.stack|Move the innermost column level onto the row axis
+D.unstack|!Move a row index level out into new columns
+D.T,D.transpose|Flip a rectangular frame so rows become columns
+crosstab|Build a contingency table from two categorical arrays
+D.dropna|Remove records unless at least three fields are populated
+S.fillna|Put zero in every gap in my Series
+S.interpolate|Estimate missing Series measurements along a straight line
+D.ffill|!Carry the previous observation down through blank cells
+D.bfill|!Use the next known value for holes in my frame
+S.isna,S.isnull,isna,isnull|Get a boolean mask for missing readings in a Series
+D.notna,D.notnull,notna,notnull|=DataFrame.notnull boolean output
+S.first_valid_index|Which label holds the earliest nonmissing entry in my vector?
+D.last_valid_index|Find the final row label with any data in this table
+S.hasnans|=Series.hasnans property
+D.sort_values|Order records by revenue descending then store ascending
+D.sort_index|!Arrange a frame alphabetically by row labels
+S.rank|Give tied scores in a Series their average place
+D.nlargest|Which ten records have the highest salaries?
+S.nsmallest|=Series.nsmallest keep all
+S.argsort|!Return the permutation of positions that would order my Series
+S.searchsorted|Where could I insert 37 in an ordered Series without breaking order?
+S.is_monotonic_decreasing|=Series.is_monotonic_decreasing with equal neighbors
+D.duplicated|!Flag all repeated customer rows without deleting anything
+D.drop_duplicates|Keep the latest occurrence of each invoice ID in a table
+S.unique,unique|List distinct tags in encounter order in one vector
+S.nunique|!How many different countries occur in this Series?
+D.value_counts|Count how often each complete row occurs
+S.factorize,factorize|Encode repeated strings as integer IDs and return a lookup of labels
+S.is_unique|=Series.is_unique check
+read_csv,read_table|Load a semicolon separated export skipping the first four lines
+read_fwf|!Read a text file whose fields occupy known character widths without separators
+D.to_csv|Write a table as comma separated text without row numbers
+read_csv|=read_csv low_memory chunksize
+S.to_csv|Save one Series as CSV with a header
+read_excel|Load every worksheet from an xlsx file into a dictionary
+D.to_excel|Send my frame to a named workbook sheet and freeze the header
+S.to_excel|=Series.to_excel startrow
+S.rolling|Compute statistics over just the last seven observations of a Series
+D.expanding|!Create windows starting at row zero and growing one row at a time
+S.ewm|Give recent Series observations exponentially more influence
+D.rolling|=DataFrame.rolling center min_periods
+D.ewm|=DataFrame.ewm halflife adjust
+S.resample|Bucket minute readings in a Series by hour for aggregation
+D.asfreq|!Conform a time indexed table to daily spacing without aggregating
+D.between_time|Limit a table to market hours across all trading days
+S.at_time|Pick the noon observation each day from my Series
+D.asof|=DataFrame.asof subset before a timestamp
+S.truncate|Trim a sorted Series outside two index boundaries
+to_numeric|Parse price strings as numbers treating junk as missing
+to_datetime|Assemble a timestamp vector from separate year month day fields
+to_timedelta|Interpret an array of durations expressed in seconds
+D.astype|Force the quantity column of my table to int32
+D.convert_dtypes|!Infer nullable extension types for all columns
+D.infer_objects|=DataFrame.infer_objects copy
+D.select_dtypes|Keep only numeric columns of a mixed table
+D.dtypes|Show the storage type of each field in a DataFrame
+S.dtype|=Series.dtype attribute
+D.set_index|Use account and date columns as compound row keys
+D.reset_index|Bring row labels back as ordinary fields and number rows from zero
+D.reindex|Insert absent customer IDs from a supplied list into my table as empty rows
+D.reindex_like|=DataFrame.reindex_like another frame
+S.rename_axis|!Change the name of the Series index without touching its entries
+D.droplevel|Discard one tier of hierarchical column labels
+D.swaplevel,D.reorder_levels|Exchange the outer and inner tiers in a frame index
+S.reorder_levels|=Series.reorder_levels three levels
+json_normalize|Flatten nested dictionaries from a web response into fields
+read_json|Load a newline delimited JSON event dump
+D.to_json|Serialize a table into a JSON array of records
+S.to_json|=Series.to_json date_format
+cut|!Assign ages to buckets using explicit boundaries
+qcut|!Split customers into four groups of roughly equal population by spending
+cut|=pandas.cut right include_lowest
+get_dummies|Make a separate indicator field for each color
+from_dummies|!Recover category names from one hot columns
+get_dummies|=get_dummies drop_first sparse
+D.query|Keep records satisfying a string expression involving two columns
+D.eval|Compute a new column using arithmetic written as a string
+D.filter|!Select column names matching a regular expression regardless of cell contents
+S.isin|Mark entries of a Series found on an allowlist
+S.between|=Series.between inclusive neither
+D.where|!Preserve cells where the condition holds and replace the rest
+S.mask|!Hide values satisfying a condition in my Series
+D.clip|Cap every measurement in the table at 100
+S.case_when|=Series.case_when caselist
+D.corr|Get a matrix of Pearson relationships among all numeric fields
+D.corrwith|!Compare corresponding columns of two tables using Spearman coefficients
+S.autocorr|Measure dependence of a Series on itself two steps earlier
+D.cov|=DataFrame.cov ddof min_periods
+D.iloc|Pick rows two through six by integer offsets from a frame
+S.loc|Slice my Series by labels including the final key
+D.iat|!Fast scalar lookup in a table by two integer positions
+D.at|!Fast scalar lookup by row and column names
+D.xs|=DataFrame.xs level drop_level
+S.take,S.iloc|Pull Series elements at positions 7 and 3
+D.get|Supply a fallback if a column does not exist
+D.describe|Show quartiles and averages for the numeric fields
+D.info|Print nonmissing counts and types in a compact table report
+S.memory_usage|=Series.memory_usage deep index
+D.shape|Get height and width as a tuple
+S.size|How many elements including missing ones are in my Series?
+D.empty|Check whether a table has an axis of length zero
+D.columns,D.keys|Retrieve field labels of a frame
+S.index,S.keys|Return row labels of my Series
+D.ndim|=DataFrame.ndim
+S.diff|Subtract yesterday's reading from today's in a Series
+D.shift|Move all observations down by two rows
+S.pct_change|!Get fractional growth between successive Series values
+D.diff|=DataFrame.diff axis columns
+date_range|Make hourly timestamps for a week
+bdate_range|Produce weekday dates excluding weekends
+period_range|Generate a sequence of quarterly periods
+timedelta_range|Build regularly spaced elapsed durations
+interval_range|=interval_range closed left
+infer_freq|Guess the cadence of a datetime index
+D.tz_convert|!Switch a timezone aware frame index from Berlin to Tokyo
+S.tz_localize|!Attach a timezone to naive Series index labels
+D.tz_localize|=DataFrame.tz_localize ambiguous
+read_sql_query,read_sql|Fetch the output of a SELECT statement into memory
+read_sql_table,read_sql|Read a database table by name
+D.to_sql|Append a frame to an existing relational table
+S.to_sql|=Series.to_sql if_exists
+read_parquet|Read specific fields from a parquet dataset
+D.to_parquet|Save a table in partitioned parquet files
+read_parquet|=read_parquet filters engine
+read_html|Extract all tables from a website
+D.to_html|Render a frame as markup for a web page
+D.to_html|=DataFrame.to_html escape classes
+D.iterrows|Yield each row as a label and Series pair
+D.itertuples|!Loop over records as named tuples
+D.items|Walk through columns together with their names
+S.items|Iterate through label and value pairs of a Series
+D.add_prefix|Put a common string before every field name
+S.add_suffix|Append a unit to every Series index label
+D.rename|Replace just two column labels using a dictionary
+S.rename|=Series.rename scalar name
+D.head|Preview the first eight records
+S.tail|See the final six readings in a Series
+D.sample|Draw a random tenth of the table reproducibly
+S.sample|=Series.sample weights replace
+D.groupby|Split records by customer before calculating totals
+D.agg,D.aggregate|Compute minimum and maximum for several fields at once
+S.transform|Apply a calculation that must keep the original Series length
+D.apply|Pass each row to a custom Python function
+S.map|Look up replacement codes from a dictionary for my Series
+D.map,D.applymap|Call a scalar function on every cell
+D.pipe|Pass the entire table through a chain of functions
+S.groupby|=Series.groupby level sort
+S.agg,S.aggregate|Summarize one Series using several reduction functions

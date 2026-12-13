@@ -1,0 +1,9 @@
+.cache/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pt
+*.safetensors
+*.zip
+.env*

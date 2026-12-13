@@ -1,0 +1,521 @@
+query_id,text,language,type,group_id,split,origin
+test-0000,Attach customer addresses to orders using customer_id in both tables,en,action,join,test,AI
+test-0001,"Match each trade with the last quote before it, even when timestamps differ",en,contrast,join,test,AI
+test-0002,merge_ordered fill_method for two calendars,en,technical,join,test,AI
+test-0003,Bring several indexed frames into one DataFrame using a list of other frames,en,action,join,test,AI
+test-0004,Put the twelve monthly tables underneath one another,en,action,join,test,AI
+test-0005,Give both frames matching axes and return the pair,en,contrast,join,test,AI
+test-0006,"Use the backup frame wherever the main table has holes, keeping the union of axes",en,action,join,test,AI
+test-0007,DataFrame.update overwrite False in place,en,technical,join,test,AI
+test-0008,Turn city names into columns when each city and date pair occurs once without aggregation,en,contrast,reshape,test,AI
+test-0009,Summarize repeated sales by region and month in a spreadsheet grid using averages,en,action,reshape,test,AI
+test-0010,Keep employee ID but gather Jan and Feb columns into variable and value fields,en,action,reshape,test,AI
+test-0011,wide_to_long stubnames with numeric suffixes,en,technical,reshape,test,AI
+test-0012,Move the innermost column level onto the row axis,en,action,reshape,test,AI
+test-0013,Move a row index level out into new columns,en,contrast,reshape,test,AI
+test-0014,Flip a rectangular frame so rows become columns,en,action,reshape,test,AI
+test-0015,Build a contingency table from two categorical arrays,en,action,reshape,test,AI
+test-0016,Remove records unless at least three fields are populated,en,action,null,test,AI
+test-0017,Put zero in every gap in my Series,en,action,null,test,AI
+test-0018,Estimate missing Series measurements along a straight line,en,action,null,test,AI
+test-0019,Carry the previous observation down through blank cells,en,contrast,null,test,AI
+test-0020,Use the next known value for holes in my frame,en,contrast,null,test,AI
+test-0021,Get a boolean mask for missing readings in a Series,en,action,null,test,AI
+test-0022,DataFrame.notnull boolean output,en,technical,null,test,AI
+test-0023,Which label holds the earliest nonmissing entry in my vector?,en,action,null,test,AI
+test-0024,Find the final row label with any data in this table,en,action,null,test,AI
+test-0025,Series.hasnans property,en,technical,null,test,AI
+test-0026,Order records by revenue descending then store ascending,en,action,sorting,test,AI
+test-0027,Arrange a frame alphabetically by row labels,en,contrast,sorting,test,AI
+test-0028,Give tied scores in a Series their average place,en,action,sorting,test,AI
+test-0029,Which ten records have the highest salaries?,en,action,sorting,test,AI
+test-0030,Series.nsmallest keep all,en,technical,sorting,test,AI
+test-0031,Return the permutation of positions that would order my Series,en,contrast,sorting,test,AI
+test-0032,Where could I insert 37 in an ordered Series without breaking order?,en,action,sorting,test,AI
+test-0033,Series.is_monotonic_decreasing with equal neighbors,en,technical,sorting,test,AI
+test-0034,Flag all repeated customer rows without deleting anything,en,contrast,duplicate,test,AI
+test-0035,Keep the latest occurrence of each invoice ID in a table,en,action,duplicate,test,AI
+test-0036,List distinct tags in encounter order in one vector,en,action,duplicate,test,AI
+test-0037,How many different countries occur in this Series?,en,contrast,duplicate,test,AI
+test-0038,Count how often each complete row occurs,en,action,duplicate,test,AI
+test-0039,Encode repeated strings as integer IDs and return a lookup of labels,en,action,duplicate,test,AI
+test-0040,Series.is_unique check,en,technical,duplicate,test,AI
+test-0041,Load a semicolon separated export skipping the first four lines,en,action,csv,test,AI
+test-0042,Read a text file whose fields occupy known character widths without separators,en,contrast,csv,test,AI
+test-0043,Write a table as comma separated text without row numbers,en,action,csv,test,AI
+test-0044,read_csv low_memory chunksize,en,technical,csv,test,AI
+test-0045,Save one Series as CSV with a header,en,action,csv,test,AI
+test-0046,Load every worksheet from an xlsx file into a dictionary,en,action,excel,test,AI
+test-0047,Send my frame to a named workbook sheet and freeze the header,en,action,excel,test,AI
+test-0048,Series.to_excel startrow,en,technical,excel,test,AI
+test-0049,Compute statistics over just the last seven observations of a Series,en,action,window,test,AI
+test-0050,Create windows starting at row zero and growing one row at a time,en,contrast,window,test,AI
+test-0051,Give recent Series observations exponentially more influence,en,action,window,test,AI
+test-0052,DataFrame.rolling center min_periods,en,technical,window,test,AI
+test-0053,DataFrame.ewm halflife adjust,en,technical,window,test,AI
+test-0054,Bucket minute readings in a Series by hour for aggregation,en,action,time,test,AI
+test-0055,Conform a time indexed table to daily spacing without aggregating,en,contrast,time,test,AI
+test-0056,Limit a table to market hours across all trading days,en,action,time,test,AI
+test-0057,Pick the noon observation each day from my Series,en,action,time,test,AI
+test-0058,DataFrame.asof subset before a timestamp,en,technical,time,test,AI
+test-0059,Trim a sorted Series outside two index boundaries,en,action,time,test,AI
+test-0060,Parse price strings as numbers treating junk as missing,en,action,types,test,AI
+test-0061,Assemble a timestamp vector from separate year month day fields,en,action,types,test,AI
+test-0062,Interpret an array of durations expressed in seconds,en,action,types,test,AI
+test-0063,Force the quantity column of my table to int32,en,action,types,test,AI
+test-0064,Infer nullable extension types for all columns,en,contrast,types,test,AI
+test-0065,DataFrame.infer_objects copy,en,technical,types,test,AI
+test-0066,Keep only numeric columns of a mixed table,en,action,types,test,AI
+test-0067,Show the storage type of each field in a DataFrame,en,action,types,test,AI
+test-0068,Series.dtype attribute,en,technical,types,test,AI
+test-0069,Use account and date columns as compound row keys,en,action,index,test,AI
+test-0070,Bring row labels back as ordinary fields and number rows from zero,en,action,index,test,AI
+test-0071,Insert absent customer IDs from a supplied list into my table as empty rows,en,action,index,test,AI
+test-0072,DataFrame.reindex_like another frame,en,technical,index,test,AI
+test-0073,Change the name of the Series index without touching its entries,en,contrast,index,test,AI
+test-0074,Discard one tier of hierarchical column labels,en,action,index,test,AI
+test-0075,Exchange the outer and inner tiers in a frame index,en,action,index,test,AI
+test-0076,Series.reorder_levels three levels,en,technical,index,test,AI
+test-0077,Flatten nested dictionaries from a web response into fields,en,action,json,test,AI
+test-0078,Load a newline delimited JSON event dump,en,action,json,test,AI
+test-0079,Serialize a table into a JSON array of records,en,action,json,test,AI
+test-0080,Series.to_json date_format,en,technical,json,test,AI
+test-0081,Assign ages to buckets using explicit boundaries,en,contrast,bins,test,AI
+test-0082,Split customers into four groups of roughly equal population by spending,en,contrast,bins,test,AI
+test-0083,pandas.cut right include_lowest,en,technical,bins,test,AI
+test-0084,Make a separate indicator field for each color,en,action,dummy,test,AI
+test-0085,Recover category names from one hot columns,en,contrast,dummy,test,AI
+test-0086,get_dummies drop_first sparse,en,technical,dummy,test,AI
+test-0087,Keep records satisfying a string expression involving two columns,en,action,filter,test,AI
+test-0088,Compute a new column using arithmetic written as a string,en,action,filter,test,AI
+test-0089,Select column names matching a regular expression regardless of cell contents,en,contrast,filter,test,AI
+test-0090,Mark entries of a Series found on an allowlist,en,action,filter,test,AI
+test-0091,Series.between inclusive neither,en,technical,filter,test,AI
+test-0092,Preserve cells where the condition holds and replace the rest,en,contrast,filter,test,AI
+test-0093,Hide values satisfying a condition in my Series,en,contrast,filter,test,AI
+test-0094,Cap every measurement in the table at 100,en,action,filter,test,AI
+test-0095,Series.case_when caselist,en,technical,filter,test,AI
+test-0096,Get a matrix of Pearson relationships among all numeric fields,en,action,stats,test,AI
+test-0097,Compare corresponding columns of two tables using Spearman coefficients,en,contrast,stats,test,AI
+test-0098,Measure dependence of a Series on itself two steps earlier,en,action,stats,test,AI
+test-0099,DataFrame.cov ddof min_periods,en,technical,stats,test,AI
+validation-0100,Pick rows two through six by integer offsets from a frame,en,action,position,validation,AI
+validation-0101,Slice my Series by labels including the final key,en,action,position,validation,AI
+validation-0102,Fast scalar lookup in a table by two integer positions,en,contrast,position,validation,AI
+validation-0103,Fast scalar lookup by row and column names,en,contrast,position,validation,AI
+validation-0104,DataFrame.xs level drop_level,en,technical,position,validation,AI
+validation-0105,Pull Series elements at positions 7 and 3,en,action,position,validation,AI
+validation-0106,Supply a fallback if a column does not exist,en,action,position,validation,AI
+validation-0107,Show quartiles and averages for the numeric fields,en,action,summary,validation,AI
+validation-0108,Print nonmissing counts and types in a compact table report,en,action,summary,validation,AI
+validation-0109,Series.memory_usage deep index,en,technical,summary,validation,AI
+validation-0110,Get height and width as a tuple,en,action,summary,validation,AI
+validation-0111,How many elements including missing ones are in my Series?,en,action,summary,validation,AI
+validation-0112,Check whether a table has an axis of length zero,en,action,summary,validation,AI
+validation-0113,Retrieve field labels of a frame,en,action,summary,validation,AI
+validation-0114,Return row labels of my Series,en,action,summary,validation,AI
+validation-0115,DataFrame.ndim,en,technical,summary,validation,AI
+validation-0116,Subtract yesterday's reading from today's in a Series,en,action,change,validation,AI
+validation-0117,Move all observations down by two rows,en,action,change,validation,AI
+validation-0118,Get fractional growth between successive Series values,en,contrast,change,validation,AI
+validation-0119,DataFrame.diff axis columns,en,technical,change,validation,AI
+validation-0120,Make hourly timestamps for a week,en,action,dates,validation,AI
+validation-0121,Produce weekday dates excluding weekends,en,action,dates,validation,AI
+validation-0122,Generate a sequence of quarterly periods,en,action,dates,validation,AI
+validation-0123,Build regularly spaced elapsed durations,en,action,dates,validation,AI
+validation-0124,interval_range closed left,en,technical,dates,validation,AI
+validation-0125,Guess the cadence of a datetime index,en,action,dates,validation,AI
+validation-0126,Switch a timezone aware frame index from Berlin to Tokyo,en,contrast,zones,validation,AI
+validation-0127,Attach a timezone to naive Series index labels,en,contrast,zones,validation,AI
+validation-0128,DataFrame.tz_localize ambiguous,en,technical,zones,validation,AI
+validation-0129,Fetch the output of a SELECT statement into memory,en,action,sql,validation,AI
+validation-0130,Read a database table by name,en,action,sql,validation,AI
+validation-0131,Append a frame to an existing relational table,en,action,sql,validation,AI
+validation-0132,Series.to_sql if_exists,en,technical,sql,validation,AI
+validation-0133,Read specific fields from a parquet dataset,en,action,parquet,validation,AI
+validation-0134,Save a table in partitioned parquet files,en,action,parquet,validation,AI
+validation-0135,read_parquet filters engine,en,technical,parquet,validation,AI
+validation-0136,Extract all tables from a website,en,action,html,validation,AI
+validation-0137,Render a frame as markup for a web page,en,action,html,validation,AI
+validation-0138,DataFrame.to_html escape classes,en,technical,html,validation,AI
+validation-0139,Yield each row as a label and Series pair,en,action,iteration,validation,AI
+validation-0140,Loop over records as named tuples,en,contrast,iteration,validation,AI
+validation-0141,Walk through columns together with their names,en,action,iteration,validation,AI
+validation-0142,Iterate through label and value pairs of a Series,en,action,iteration,validation,AI
+validation-0143,Put a common string before every field name,en,action,prefix,validation,AI
+validation-0144,Append a unit to every Series index label,en,action,prefix,validation,AI
+validation-0145,Replace just two column labels using a dictionary,en,action,prefix,validation,AI
+validation-0146,Series.rename scalar name,en,technical,prefix,validation,AI
+validation-0147,Preview the first eight records,en,action,sample,validation,AI
+validation-0148,See the final six readings in a Series,en,action,sample,validation,AI
+validation-0149,Draw a random tenth of the table reproducibly,en,action,sample,validation,AI
+validation-0150,Series.sample weights replace,en,technical,sample,validation,AI
+validation-0151,Split records by customer before calculating totals,en,action,group,validation,AI
+validation-0152,Compute minimum and maximum for several fields at once,en,action,group,validation,AI
+validation-0153,Apply a calculation that must keep the original Series length,en,action,group,validation,AI
+validation-0154,Pass each row to a custom Python function,en,action,group,validation,AI
+validation-0155,Look up replacement codes from a dictionary for my Series,en,action,group,validation,AI
+validation-0156,Call a scalar function on every cell,en,action,group,validation,AI
+validation-0157,Pass the entire table through a chain of functions,en,action,group,validation,AI
+validation-0158,Series.groupby level sort,en,technical,group,validation,AI
+validation-0159,Summarize one Series using several reduction functions,en,action,group,validation,AI
+train-0160,DataFrame Return a Series/DataFrame with absolute numeric value of each element.,en,summary,abs,train,script
+train-0161,pandas.DataFrame.abs ,en,technical,abs,train,script
+train-0162,"DataFrame Get Addition of dataframe and other, element-wise (binary operator add).",en,summary,arithmetic,train,script
+train-0163,pandas.DataFrame.add other axis level fill_value,en,technical,arithmetic,train,script
+train-0164,"DataFrame Return whether all elements are True, potentially over an axis.",en,summary,boolean,train,script
+train-0165,pandas.DataFrame.all ,en,technical,boolean,train,script
+train-0166,"DataFrame Return whether any element is True, potentially over an axis.",en,summary,boolean,train,script
+train-0167,pandas.DataFrame.any ,en,technical,boolean,train,script
+train-0168,DataFrame Assign new columns to a DataFrame.,en,summary,change_fields,train,script
+train-0169,pandas.DataFrame.assign ,en,technical,change_fields,train,script
+train-0170,DataFrame Dictionary of global attributes of this dataset.,en,summary,attrs,train,script
+train-0171,pandas.DataFrame.attrs ,en,technical,attrs,train,script
+train-0172,DataFrame Return the bool of a single element Series or DataFrame.,en,summary,boolean,train,script
+train-0173,pandas.DataFrame.bool ,en,technical,boolean,train,script
+train-0174,DataFrame Make a box plot from DataFrame columns.,en,summary,plot,train,script
+train-0175,pandas.DataFrame.boxplot column by ax fontsize,en,technical,plot,train,script
+train-0176,DataFrame Compare to another DataFrame and show the differences.,en,summary,compare,train,script
+train-0177,pandas.DataFrame.compare other align_axis keep_shape keep_equal,en,technical,compare,train,script
+train-0178,DataFrame Make a copy of this object's indices and data.,en,summary,copy,train,script
+train-0179,pandas.DataFrame.copy deep,en,technical,copy,train,script
+train-0180,DataFrame Count non-NA cells for each column or row.,en,summary,totals,train,script
+train-0181,pandas.DataFrame.count axis numeric_only,en,technical,totals,train,script
+train-0182,DataFrame Return cumulative maximum over a DataFrame or Series axis.,en,summary,running,train,script
+train-0183,pandas.DataFrame.cummax ,en,technical,running,train,script
+train-0184,DataFrame Return cumulative minimum over a DataFrame or Series axis.,en,summary,running,train,script
+train-0185,pandas.DataFrame.cummin ,en,technical,running,train,script
+train-0186,DataFrame Return cumulative product over a DataFrame or Series axis.,en,summary,running,train,script
+train-0187,pandas.DataFrame.cumprod ,en,technical,running,train,script
+train-0188,DataFrame Return cumulative sum over a DataFrame or Series axis.,en,summary,running,train,script
+train-0189,pandas.DataFrame.cumsum ,en,technical,running,train,script
+train-0190,"DataFrame Get Floating division of dataframe and other, element-wise (binary operator truediv).",en,summary,arithmetic,train,script
+train-0191,pandas.DataFrame.div other axis level fill_value,en,technical,arithmetic,train,script
+train-0192,DataFrame Compute the matrix multiplication between the DataFrame and other.,en,summary,dot,train,script
+train-0193,pandas.DataFrame.dot other,en,technical,dot,train,script
+train-0194,DataFrame Drop specified labels from rows or columns.,en,summary,change_fields,train,script
+train-0195,pandas.DataFrame.drop labels axis index columns,en,technical,change_fields,train,script
+train-0196,"DataFrame Get Equal to of dataframe and other, element-wise (binary operator eq).",en,summary,compare,train,script
+train-0197,pandas.DataFrame.eq other axis level,en,technical,compare,train,script
+train-0198,DataFrame Test whether two objects contain the same elements.,en,summary,compare,train,script
+train-0199,pandas.DataFrame.equals other,en,technical,compare,train,script
+train-0200,"DataFrame Get Integer division of dataframe and other, element-wise (binary operator floordiv).",en,summary,arithmetic,train,script
+train-0201,pandas.DataFrame.floordiv other axis level fill_value,en,technical,arithmetic,train,script
+train-0202,DataFrame Construct DataFrame from dict of array-like or dicts.,en,summary,dict,train,script
+train-0203,pandas.DataFrame.from_dict data orient dtype columns,en,technical,dict,train,script
+train-0204,DataFrame Convert structured or record ndarray to DataFrame.,en,summary,records,train,script
+train-0205,pandas.DataFrame.from_records data index exclude columns,en,technical,records,train,script
+train-0206,"DataFrame Get Greater than or equal to of dataframe and other, element-wise (binary operator ge).",en,summary,compare,train,script
+train-0207,pandas.DataFrame.ge other axis level,en,technical,compare,train,script
+train-0208,"DataFrame Get Greater than of dataframe and other, element-wise (binary operator gt).",en,summary,compare,train,script
+train-0209,pandas.DataFrame.gt other axis level,en,technical,compare,train,script
+train-0210,DataFrame Make a histogram of the DataFrame's columns.,en,summary,plot,train,script
+train-0211,pandas.DataFrame.hist data column by grid,en,technical,plot,train,script
+train-0212,DataFrame Return index of first occurrence of maximum over requested axis.,en,summary,totals,train,script
+train-0213,pandas.DataFrame.idxmax axis skipna numeric_only,en,technical,totals,train,script
+train-0214,DataFrame Return index of first occurrence of minimum over requested axis.,en,summary,totals,train,script
+train-0215,pandas.DataFrame.idxmin axis skipna numeric_only,en,technical,totals,train,script
+train-0216,DataFrame Insert column into DataFrame at specified location.,en,summary,change_fields,train,script
+train-0217,pandas.DataFrame.insert loc column value allow_duplicates,en,technical,change_fields,train,script
+train-0218,DataFrame Return unbiased kurtosis over requested axis.,en,summary,totals,train,script
+train-0219,pandas.DataFrame.kurt axis skipna numeric_only,en,technical,totals,train,script
+train-0220,"DataFrame Get Less than or equal to of dataframe and other, element-wise (binary operator le).",en,summary,compare,train,script
+train-0221,pandas.DataFrame.le other axis level,en,technical,compare,train,script
+train-0222,"DataFrame Get Less than of dataframe and other, element-wise (binary operator lt).",en,summary,compare,train,script
+train-0223,pandas.DataFrame.lt other axis level,en,technical,compare,train,script
+train-0224,DataFrame Return the maximum of the values over the requested axis.,en,summary,totals,train,script
+train-0225,pandas.DataFrame.max axis skipna numeric_only,en,technical,totals,train,script
+train-0226,DataFrame Return the mean of the values over the requested axis.,en,summary,totals,train,script
+train-0227,pandas.DataFrame.mean axis skipna numeric_only,en,technical,totals,train,script
+train-0228,DataFrame Return the median of the values over the requested axis.,en,summary,totals,train,script
+train-0229,pandas.DataFrame.median axis skipna numeric_only,en,technical,totals,train,script
+train-0230,DataFrame Return the minimum of the values over the requested axis.,en,summary,totals,train,script
+train-0231,pandas.DataFrame.min axis skipna numeric_only,en,technical,totals,train,script
+train-0232,"DataFrame Get Modulo of dataframe and other, element-wise (binary operator mod).",en,summary,arithmetic,train,script
+train-0233,pandas.DataFrame.mod other axis level fill_value,en,technical,arithmetic,train,script
+train-0234,DataFrame Get the mode(s) of each element along the selected axis.,en,summary,totals,train,script
+train-0235,pandas.DataFrame.mode axis numeric_only dropna,en,technical,totals,train,script
+train-0236,"DataFrame Get Multiplication of dataframe and other, element-wise (binary operator mul).",en,summary,arithmetic,train,script
+train-0237,pandas.DataFrame.mul other axis level fill_value,en,technical,arithmetic,train,script
+train-0238,"DataFrame Get Not equal to of dataframe and other, element-wise (binary operator ne).",en,summary,compare,train,script
+train-0239,pandas.DataFrame.ne other axis level,en,technical,compare,train,script
+train-0240,DataFrame Make plots of Series or DataFrame.,en,summary,plot,train,script
+train-0241,pandas.DataFrame.plot data x y kind,en,technical,plot,train,script
+train-0242,DataFrame Return item and drop from frame. Raise KeyError if not found.,en,summary,change_fields,train,script
+train-0243,pandas.DataFrame.pop item,en,technical,change_fields,train,script
+train-0244,"DataFrame Get Exponential power of dataframe and other, element-wise (binary operator pow).",en,summary,arithmetic,train,script
+train-0245,pandas.DataFrame.pow other axis level fill_value,en,technical,arithmetic,train,script
+train-0246,DataFrame Return the product of the values over the requested axis.,en,summary,totals,train,script
+train-0247,pandas.DataFrame.prod axis skipna numeric_only min_count,en,technical,totals,train,script
+train-0248,DataFrame Return values at the given quantile over requested axis.,en,summary,totals,train,script
+train-0249,pandas.DataFrame.quantile q axis numeric_only interpolation,en,technical,totals,train,script
+train-0250,"DataFrame Get Addition of dataframe and other, element-wise (binary operator radd).",en,summary,arithmetic,train,script
+train-0251,pandas.DataFrame.radd other axis level fill_value,en,technical,arithmetic,train,script
+train-0252,"DataFrame Get Floating division of dataframe and other, element-wise (binary operator rtruediv).",en,summary,arithmetic,train,script
+train-0253,pandas.DataFrame.rdiv other axis level fill_value,en,technical,arithmetic,train,script
+train-0254,DataFrame Replace values given in to_replace with value.,en,summary,replace,train,script
+train-0255,pandas.DataFrame.replace to_replace value inplace limit,en,technical,replace,train,script
+train-0256,"DataFrame Get Integer division of dataframe and other, element-wise (binary operator rfloordiv).",en,summary,arithmetic,train,script
+train-0257,pandas.DataFrame.rfloordiv other axis level fill_value,en,technical,arithmetic,train,script
+train-0258,"DataFrame Get Modulo of dataframe and other, element-wise (binary operator rmod).",en,summary,arithmetic,train,script
+train-0259,pandas.DataFrame.rmod other axis level fill_value,en,technical,arithmetic,train,script
+train-0260,"DataFrame Get Multiplication of dataframe and other, element-wise (binary operator rmul).",en,summary,arithmetic,train,script
+train-0261,pandas.DataFrame.rmul other axis level fill_value,en,technical,arithmetic,train,script
+train-0262,DataFrame Round a DataFrame to a variable number of decimal places.,en,summary,round,train,script
+train-0263,pandas.DataFrame.round decimals,en,technical,round,train,script
+train-0264,"DataFrame Get Exponential power of dataframe and other, element-wise (binary operator rpow).",en,summary,arithmetic,train,script
+train-0265,pandas.DataFrame.rpow other axis level fill_value,en,technical,arithmetic,train,script
+train-0266,"DataFrame Get Subtraction of dataframe and other, element-wise (binary operator rsub).",en,summary,arithmetic,train,script
+train-0267,pandas.DataFrame.rsub other axis level fill_value,en,technical,arithmetic,train,script
+train-0268,DataFrame Return unbiased standard error of the mean over requested axis.,en,summary,totals,train,script
+train-0269,pandas.DataFrame.sem axis skipna ddof numeric_only,en,technical,totals,train,script
+train-0270,DataFrame Return a new object with updated flags.,en,summary,set_flags,train,script
+train-0271,pandas.DataFrame.set_flags copy allows_duplicate_labels,en,technical,set_flags,train,script
+train-0272,DataFrame Return unbiased skew over requested axis.,en,summary,totals,train,script
+train-0273,pandas.DataFrame.skew axis skipna numeric_only,en,technical,totals,train,script
+train-0274,DataFrame DataFrame accessor for sparse data.,en,summary,sparse,train,script
+train-0275,pandas.DataFrame.sparse ,en,technical,sparse,train,script
+train-0276,DataFrame Squeeze 1 dimensional axis objects into scalars.,en,summary,squeeze,train,script
+train-0277,pandas.DataFrame.squeeze axis,en,technical,squeeze,train,script
+train-0278,DataFrame Return sample standard deviation over requested axis.,en,summary,totals,train,script
+train-0279,pandas.DataFrame.std axis skipna ddof numeric_only,en,technical,totals,train,script
+train-0280,DataFrame Returns a Styler object.,en,summary,style,train,script
+train-0281,pandas.DataFrame.style ,en,technical,style,train,script
+train-0282,"DataFrame Get Subtraction of dataframe and other, element-wise (binary operator sub).",en,summary,arithmetic,train,script
+train-0283,pandas.DataFrame.sub other axis level fill_value,en,technical,arithmetic,train,script
+train-0284,DataFrame Return the sum of the values over the requested axis.,en,summary,totals,train,script
+train-0285,pandas.DataFrame.sum axis skipna numeric_only min_count,en,technical,totals,train,script
+train-0286,DataFrame Copy object to the system clipboard.,en,summary,clipboard,train,script
+train-0287,pandas.DataFrame.to_clipboard excel sep read_clipboard,en,technical,clipboard,train,script
+train-0288,DataFrame Convert the DataFrame to a dictionary.,en,summary,dict,train,script
+train-0289,pandas.DataFrame.to_dict orient into index,en,technical,dict,train,script
+train-0290,DataFrame Write a DataFrame to the binary Feather format.,en,summary,feather,train,script
+train-0291,pandas.DataFrame.to_feather path,en,technical,feather,train,script
+train-0292,DataFrame Write a DataFrame to a Google BigQuery table.,en,summary,gbq,train,script
+train-0293,pandas.DataFrame.to_gbq destination_table project_id chunksize reauth,en,technical,gbq,train,script
+train-0294,DataFrame Write the contained data to an HDF5 file using HDFStore.,en,summary,hdf,train,script
+train-0295,pandas.DataFrame.to_hdf path_or_buf key mode complevel,en,technical,hdf,train,script
+train-0296,"DataFrame Render object to a LaTeX tabular, longtable, or nested table.",en,summary,to_latex,train,script
+train-0297,pandas.DataFrame.to_latex buf columns header index,en,technical,to_latex,train,script
+train-0298,DataFrame Print DataFrame in Markdown-friendly format.,en,summary,to_markdown,train,script
+train-0299,pandas.DataFrame.to_markdown buf mode index storage_options,en,technical,to_markdown,train,script
+train-0300,DataFrame Convert the DataFrame to a NumPy array.,en,summary,array,train,script
+train-0301,pandas.DataFrame.to_numpy dtype copy na_value,en,technical,array,train,script
+train-0302,DataFrame Write a DataFrame to the ORC format.,en,summary,orc,train,script
+train-0303,pandas.DataFrame.to_orc path engine index engine_kwargs,en,technical,orc,train,script
+train-0304,DataFrame Convert DataFrame from DatetimeIndex to PeriodIndex.,en,summary,period,train,script
+train-0305,pandas.DataFrame.to_period freq axis copy,en,technical,period,train,script
+train-0306,DataFrame Pickle (serialize) object to file.,en,summary,pickle,train,script
+train-0307,pandas.DataFrame.to_pickle path compression protocol storage_options,en,technical,pickle,train,script
+train-0308,DataFrame Convert DataFrame to a NumPy record array.,en,summary,records,train,script
+train-0309,pandas.DataFrame.to_records index column_dtypes index_dtypes,en,technical,records,train,script
+train-0310,DataFrame Export DataFrame object to Stata dta format.,en,summary,stata,train,script
+train-0311,pandas.DataFrame.to_stata path convert_dates write_index byteorder,en,technical,stata,train,script
+train-0312,DataFrame Render a DataFrame to a console-friendly tabular output.,en,summary,to_string,train,script
+train-0313,pandas.DataFrame.to_string line_width min_rows max_colwidth encoding,en,technical,to_string,train,script
+train-0314,"DataFrame Cast to DatetimeIndex of timestamps, at *beginning* of period.",en,summary,period,train,script
+train-0315,pandas.DataFrame.to_timestamp freq how axis copy,en,technical,period,train,script
+train-0316,DataFrame Return an xarray object from the pandas object.,en,summary,to_xarray,train,script
+train-0317,pandas.DataFrame.to_xarray ,en,technical,to_xarray,train,script
+train-0318,DataFrame Render a DataFrame to an XML document.,en,summary,xml,train,script
+train-0319,pandas.DataFrame.to_xml path_or_buffer index root_name row_name,en,technical,xml,train,script
+train-0320,DataFrame Return a Numpy representation of the DataFrame.,en,summary,array,train,script
+train-0321,pandas.DataFrame.values ,en,technical,array,train,script
+train-0322,DataFrame Return unbiased variance over requested axis.,en,summary,totals,train,script
+train-0323,pandas.DataFrame.var axis skipna ddof numeric_only,en,technical,totals,train,script
+train-0324,Series Return a Series/DataFrame with absolute numeric value of each element.,en,summary,abs,train,script
+train-0325,pandas.Series.abs ,en,technical,abs,train,script
+train-0326,"Series Return Addition of series and other, element-wise (binary operator add).",en,summary,arithmetic,train,script
+train-0327,pandas.Series.add other level fill_value axis,en,technical,arithmetic,train,script
+train-0328,"Series Return whether all elements are True, potentially over an axis.",en,summary,boolean,train,script
+train-0329,pandas.Series.all ,en,technical,boolean,train,script
+train-0330,"Series Return whether any element is True, potentially over an axis.",en,summary,boolean,train,script
+train-0331,pandas.Series.any ,en,technical,boolean,train,script
+train-0332,Series Return int position of the largest value in the Series.,en,summary,totals,train,script
+train-0333,pandas.Series.argmax axis skipna,en,technical,totals,train,script
+train-0334,Series Return int position of the smallest value in the Series.,en,summary,totals,train,script
+train-0335,pandas.Series.argmin axis skipna,en,technical,totals,train,script
+train-0336,Series The ExtensionArray of the data backing this Series or Index.,en,summary,array,train,script
+train-0337,pandas.Series.array ,en,technical,array,train,script
+train-0338,Series Dictionary of global attributes of this dataset.,en,summary,attrs,train,script
+train-0339,pandas.Series.attrs ,en,technical,attrs,train,script
+train-0340,Series Return the bool of a single element Series or DataFrame.,en,summary,boolean,train,script
+train-0341,pandas.Series.bool ,en,technical,boolean,train,script
+train-0342,Series Accessor object for categorical properties of the Series values.,en,summary,cat,train,script
+train-0343,pandas.Series.cat data,en,technical,cat,train,script
+train-0344,Series Compare to another Series and show the differences.,en,summary,compare,train,script
+train-0345,pandas.Series.compare other align_axis keep_shape keep_equal,en,technical,compare,train,script
+train-0346,Series Make a copy of this object's indices and data.,en,summary,copy,train,script
+train-0347,pandas.Series.copy deep,en,technical,copy,train,script
+train-0348,Series Return number of non-NA/null observations in the Series.,en,summary,totals,train,script
+train-0349,pandas.Series.count ,en,technical,totals,train,script
+train-0350,Series Return cumulative maximum over a DataFrame or Series axis.,en,summary,running,train,script
+train-0351,pandas.Series.cummax ,en,technical,running,train,script
+train-0352,Series Return cumulative minimum over a DataFrame or Series axis.,en,summary,running,train,script
+train-0353,pandas.Series.cummin ,en,technical,running,train,script
+train-0354,Series Return cumulative product over a DataFrame or Series axis.,en,summary,running,train,script
+train-0355,pandas.Series.cumprod ,en,technical,running,train,script
+train-0356,Series Return cumulative sum over a DataFrame or Series axis.,en,summary,running,train,script
+train-0357,pandas.Series.cumsum ,en,technical,running,train,script
+train-0358,"Series Return Floating division of series and other, element-wise (binary operator truediv).",en,summary,arithmetic,train,script
+train-0359,pandas.Series.div other level fill_value axis,en,technical,arithmetic,train,script
+train-0360,Series Compute the dot product between the Series and the columns of other.,en,summary,dot,train,script
+train-0361,pandas.Series.dot other,en,technical,dot,train,script
+train-0362,Series Return Series with specified index labels removed.,en,summary,change_fields,train,script
+train-0363,pandas.Series.drop labels axis index columns,en,technical,change_fields,train,script
+train-0364,Series Accessor object for datetimelike properties of the Series values.,en,summary,dt,train,script
+train-0365,pandas.Series.dt ,en,technical,dt,train,script
+train-0366,"Series Return Equal to of series and other, element-wise (binary operator eq).",en,summary,compare,train,script
+train-0367,pandas.Series.eq other level fill_value axis,en,technical,compare,train,script
+train-0368,Series Test whether two objects contain the same elements.,en,summary,compare,train,script
+train-0369,pandas.Series.equals other,en,technical,compare,train,script
+train-0370,Series Get the properties associated with this pandas object.,en,summary,flags,train,script
+train-0371,pandas.Series.flags Flags,en,technical,flags,train,script
+train-0372,"Series Return Integer division of series and other, element-wise (binary operator floordiv).",en,summary,arithmetic,train,script
+train-0373,pandas.Series.floordiv other level fill_value axis,en,technical,arithmetic,train,script
+train-0374,"Series Return Greater than or equal to of series and other, element-wise (binary operator ge).",en,summary,compare,train,script
+train-0375,pandas.Series.ge other level fill_value axis,en,technical,compare,train,script
+train-0376,"Series Return Greater than of series and other, element-wise (binary operator gt).",en,summary,compare,train,script
+train-0377,pandas.Series.gt other level fill_value axis,en,technical,compare,train,script
+train-0378,Series Draw histogram of the input series using matplotlib.,en,summary,plot,train,script
+train-0379,pandas.Series.hist by ax grid xlabelsize,en,technical,plot,train,script
+train-0380,Series Return the row label of the maximum value.,en,summary,totals,train,script
+train-0381,pandas.Series.idxmax axis skipna,en,technical,totals,train,script
+train-0382,Series Return the row label of the minimum value.,en,summary,totals,train,script
+train-0383,pandas.Series.idxmin axis skipna,en,technical,totals,train,script
+train-0384,Series Return the first element of the underlying data as a Python scalar.,en,summary,item,train,script
+train-0385,pandas.Series.item ,en,technical,item,train,script
+train-0386,Series Return unbiased kurtosis over requested axis.,en,summary,totals,train,script
+train-0387,pandas.Series.kurt axis skipna numeric_only,en,technical,totals,train,script
+train-0388,"Series Return Less than or equal to of series and other, element-wise (binary operator le).",en,summary,compare,train,script
+train-0389,pandas.Series.le other level fill_value axis,en,technical,compare,train,script
+train-0390,"Series Return Less than of series and other, element-wise (binary operator lt).",en,summary,compare,train,script
+train-0391,pandas.Series.lt other level fill_value axis,en,technical,compare,train,script
+train-0392,Series Return the maximum of the values over the requested axis.,en,summary,totals,train,script
+train-0393,pandas.Series.max axis skipna numeric_only,en,technical,totals,train,script
+train-0394,Series Return the mean of the values over the requested axis.,en,summary,totals,train,script
+train-0395,pandas.Series.mean axis skipna numeric_only,en,technical,totals,train,script
+train-0396,Series Return the median of the values over the requested axis.,en,summary,totals,train,script
+train-0397,pandas.Series.median axis skipna numeric_only,en,technical,totals,train,script
+train-0398,Series Return the minimum of the values over the requested axis.,en,summary,totals,train,script
+train-0399,pandas.Series.min axis skipna numeric_only,en,technical,totals,train,script
+train-0400,"Series Return Modulo of series and other, element-wise (binary operator mod).",en,summary,arithmetic,train,script
+train-0401,pandas.Series.mod other level fill_value axis,en,technical,arithmetic,train,script
+train-0402,Series Return the mode(s) of the Series.,en,summary,totals,train,script
+train-0403,pandas.Series.mode dropna,en,technical,totals,train,script
+train-0404,"Series Return Multiplication of series and other, element-wise (binary operator mul).",en,summary,arithmetic,train,script
+train-0405,pandas.Series.mul other level fill_value axis,en,technical,arithmetic,train,script
+train-0406,Series Return the name of the Series.,en,summary,name,train,script
+train-0407,pandas.Series.name ,en,technical,name,train,script
+train-0408,"Series Return Not equal to of series and other, element-wise (binary operator ne).",en,summary,compare,train,script
+train-0409,pandas.Series.ne other level fill_value axis,en,technical,compare,train,script
+train-0410,Series Make plots of Series or DataFrame.,en,summary,plot,train,script
+train-0411,pandas.Series.plot data x y kind,en,technical,plot,train,script
+train-0412,Series Return item and drops from series. Raise KeyError if not found.,en,summary,change_fields,train,script
+train-0413,pandas.Series.pop item,en,technical,change_fields,train,script
+train-0414,"Series Return Exponential power of series and other, element-wise (binary operator pow).",en,summary,arithmetic,train,script
+train-0415,pandas.Series.pow other level fill_value axis,en,technical,arithmetic,train,script
+train-0416,Series Return the product of the values over the requested axis.,en,summary,totals,train,script
+train-0417,pandas.Series.prod axis skipna numeric_only min_count,en,technical,totals,train,script
+train-0418,Series Return value at the given quantile.,en,summary,totals,train,script
+train-0419,pandas.Series.quantile q interpolation,en,technical,totals,train,script
+train-0420,"Series Return Addition of series and other, element-wise (binary operator radd).",en,summary,arithmetic,train,script
+train-0421,pandas.Series.radd other level fill_value axis,en,technical,arithmetic,train,script
+train-0422,Series Return the flattened underlying data as an ndarray or ExtensionArray.,en,summary,array,train,script
+train-0423,pandas.Series.ravel ,en,technical,array,train,script
+train-0424,"Series Return Floating division of series and other, element-wise (binary operator rtruediv).",en,summary,arithmetic,train,script
+train-0425,pandas.Series.rdiv other level fill_value axis,en,technical,arithmetic,train,script
+train-0426,Series Repeat elements of a Series.,en,summary,repeat,train,script
+train-0427,pandas.Series.repeat ,en,technical,repeat,train,script
+train-0428,Series Replace values given in to_replace with value.,en,summary,replace,train,script
+train-0429,pandas.Series.replace to_replace value inplace limit,en,technical,replace,train,script
+train-0430,"Series Return Integer division of series and other, element-wise (binary operator rfloordiv).",en,summary,arithmetic,train,script
+train-0431,pandas.Series.rfloordiv other level fill_value axis,en,technical,arithmetic,train,script
+train-0432,"Series Return Modulo of series and other, element-wise (binary operator rmod).",en,summary,arithmetic,train,script
+train-0433,pandas.Series.rmod other level fill_value axis,en,technical,arithmetic,train,script
+train-0434,"Series Return Multiplication of series and other, element-wise (binary operator rmul).",en,summary,arithmetic,train,script
+train-0435,pandas.Series.rmul other level fill_value axis,en,technical,arithmetic,train,script
+train-0436,Series Round each value in a Series to the given number of decimals.,en,summary,round,train,script
+train-0437,pandas.Series.round decimals,en,technical,round,train,script
+train-0438,"Series Return Exponential power of series and other, element-wise (binary operator rpow).",en,summary,arithmetic,train,script
+train-0439,pandas.Series.rpow other level fill_value axis,en,technical,arithmetic,train,script
+train-0440,"Series Return Subtraction of series and other, element-wise (binary operator rsub).",en,summary,arithmetic,train,script
+train-0441,pandas.Series.rsub other level fill_value axis,en,technical,arithmetic,train,script
+train-0442,Series Return unbiased standard error of the mean over requested axis.,en,summary,totals,train,script
+train-0443,pandas.Series.sem axis skipna ddof numeric_only,en,technical,totals,train,script
+train-0444,Series Return a new object with updated flags.,en,summary,set_flags,train,script
+train-0445,pandas.Series.set_flags copy allows_duplicate_labels,en,technical,set_flags,train,script
+train-0446,Series Return unbiased skew over requested axis.,en,summary,totals,train,script
+train-0447,pandas.Series.skew axis skipna numeric_only,en,technical,totals,train,script
+train-0448,Series Accessor for SparseSparse from other sparse matrix data types.,en,summary,sparse,train,script
+train-0449,pandas.Series.sparse ,en,technical,sparse,train,script
+train-0450,Series Squeeze 1 dimensional axis objects into scalars.,en,summary,squeeze,train,script
+train-0451,pandas.Series.squeeze axis,en,technical,squeeze,train,script
+train-0452,Series Return sample standard deviation over requested axis.,en,summary,totals,train,script
+train-0453,pandas.Series.std axis skipna ddof numeric_only,en,technical,totals,train,script
+train-0454,Series Vectorized string functions for Series and Index.,en,summary,str,train,script
+train-0455,pandas.Series.str ,en,technical,str,train,script
+train-0456,"Series Return Subtraction of series and other, element-wise (binary operator sub).",en,summary,arithmetic,train,script
+train-0457,pandas.Series.sub other level fill_value axis,en,technical,arithmetic,train,script
+train-0458,Series Return the sum of the values over the requested axis.,en,summary,totals,train,script
+train-0459,pandas.Series.sum axis skipna numeric_only min_count,en,technical,totals,train,script
+train-0460,Series Copy object to the system clipboard.,en,summary,clipboard,train,script
+train-0461,pandas.Series.to_clipboard excel sep read_clipboard,en,technical,clipboard,train,script
+train-0462,Series Convert Series to {label -> value} dict or dict-like object.,en,summary,dict,train,script
+train-0463,pandas.Series.to_dict into,en,technical,dict,train,script
+train-0464,Series Convert Series to DataFrame.,en,summary,to_frame,train,script
+train-0465,pandas.Series.to_frame name,en,technical,to_frame,train,script
+train-0466,Series Write the contained data to an HDF5 file using HDFStore.,en,summary,hdf,train,script
+train-0467,pandas.Series.to_hdf path_or_buf key mode complevel,en,technical,hdf,train,script
+train-0468,"Series Render object to a LaTeX tabular, longtable, or nested table.",en,summary,to_latex,train,script
+train-0469,pandas.Series.to_latex buf columns header index,en,technical,to_latex,train,script
+train-0470,Series Return a list of the values.,en,summary,to_list,train,script
+train-0471,pandas.Series.to_list ,en,technical,to_list,train,script
+train-0472,Series Print Series in Markdown-friendly format.,en,summary,to_markdown,train,script
+train-0473,pandas.Series.to_markdown buf mode index storage_options,en,technical,to_markdown,train,script
+train-0474,Series A NumPy ndarray representing the values in this Series or Index.,en,summary,array,train,script
+train-0475,pandas.Series.to_numpy dtype copy na_value,en,technical,array,train,script
+train-0476,Series Convert Series from DatetimeIndex to PeriodIndex.,en,summary,period,train,script
+train-0477,pandas.Series.to_period freq copy,en,technical,period,train,script
+train-0478,Series Pickle (serialize) object to file.,en,summary,pickle,train,script
+train-0479,pandas.Series.to_pickle path compression protocol storage_options,en,technical,pickle,train,script
+train-0480,Series Render a string representation of the Series.,en,summary,to_string,train,script
+train-0481,pandas.Series.to_string buf na_rep float_format header,en,technical,to_string,train,script
+train-0482,"Series Cast to DatetimeIndex of Timestamps, at *beginning* of period.",en,summary,period,train,script
+train-0483,pandas.Series.to_timestamp freq how copy,en,technical,period,train,script
+train-0484,Series Return an xarray object from the pandas object.,en,summary,to_xarray,train,script
+train-0485,pandas.Series.to_xarray ,en,technical,to_xarray,train,script
+train-0486,Series Return Series as ndarray or ndarray-like depending on the dtype.,en,summary,array,train,script
+train-0487,pandas.Series.values ,en,technical,array,train,script
+train-0488,Series Return unbiased variance over requested axis.,en,summary,totals,train,script
+train-0489,pandas.Series.var axis skipna ddof numeric_only,en,technical,totals,train,script
+train-0490,Series Create a new view of the Series.,en,summary,view,train,script
+train-0491,pandas.Series.view dtype,en,technical,view,train,script
+train-0492,pandas Create an array.,en,summary,array,train,script
+train-0493,pandas.array data dtype copy,en,technical,array,train,script
+train-0494,pandas Read text from clipboard and pass to pandas.read_csv.,en,summary,clipboard,train,script
+train-0495,pandas.read_clipboard sep dtype_backend,en,technical,clipboard,train,script
+train-0496,pandas Load a feather-format object from the file path.,en,summary,feather,train,script
+train-0497,pandas.read_feather path columns use_threads storage_options,en,technical,feather,train,script
+train-0498,pandas Load data from Google BigQuery.,en,summary,gbq,train,script
+train-0499,pandas.read_gbq query project_id index_col col_order,en,technical,gbq,train,script
+train-0500,"pandas Read from the store, close it if we opened it.",en,summary,hdf,train,script
+train-0501,pandas.read_hdf path_or_buf key mode errors,en,technical,hdf,train,script
+train-0502,"pandas Load an ORC object from the file path, returning a DataFrame.",en,summary,orc,train,script
+train-0503,pandas.read_orc path columns dtype_backend filesystem,en,technical,orc,train,script
+train-0504,pandas Load pickled pandas object (or any object) from file.,en,summary,pickle,train,script
+train-0505,pandas.read_pickle filepath_or_buffer compression storage_options,en,technical,pickle,train,script
+train-0506,pandas Read SAS files stored as either XPORT or SAS7BDAT format files.,en,summary,read_sas,train,script
+train-0507,pandas.read_sas filepath_or_buffer format index encoding,en,technical,read_sas,train,script
+train-0508,"pandas Load an SPSS file from the file path, returning a DataFrame.",en,summary,read_spss,train,script
+train-0509,pandas.read_spss path usecols convert_categoricals dtype_backend,en,technical,read_spss,train,script
+train-0510,pandas Read Stata file into DataFrame.,en,summary,stata,train,script
+train-0511,pandas.read_stata filepath_or_buffer convert_dates convert_categoricals index_col,en,technical,stata,train,script
+train-0512,pandas Read XML document into a pandas.DataFrame object.,en,summary,xml,train,script
+train-0513,pandas.read_xml path_or_buffer xpath namespaces elems_only,en,technical,xml,train,script
+train-0514,pandas Format float representation in DataFrame with SI notation.,en,summary,set_eng_float_format,train,script
+train-0515,pandas.set_eng_float_format accuracy use_eng_prefix,en,technical,set_eng_float_format,train,script
+train-0516,"pandas Provide useful information, important for bug reports.",en,summary,show_versions,train,script
+train-0517,pandas.show_versions as_json commit python OS,en,technical,show_versions,train,script
+train-0518,pandas Run the pandas test suite using pytest.,en,summary,test,train,script
+train-0519,pandas.test extra_args run_doctests,en,technical,test,train,script

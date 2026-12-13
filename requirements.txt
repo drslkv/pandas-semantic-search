@@ -1,0 +1,11 @@
+pandas==2.2.3
+numpy==2.3.5
+torch==2.12.1
+transformers==5.12.1
+tokenizers==0.22.2
+safetensors==0.8.0
+matplotlib==3.10.6
+nbformat==5.10.4
+nbclient==0.10.2
+ipykernel==6.31.0
+notebook==7.4.5

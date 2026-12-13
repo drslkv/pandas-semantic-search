@@ -1,0 +1,50 @@
+test
+join merge join merge_asof merge_ordered concat align combine combine_first update
+reshape pivot pivot_table melt wide_to_long lreshape stack unstack transpose T swapaxes crosstab
+null isna isnull notna notnull dropna fillna interpolate pad ffill backfill bfill first_valid_index last_valid_index hasnans
+sorting sort_values sort_index argsort searchsorted is_monotonic_increasing is_monotonic_decreasing rank nlargest nsmallest
+duplicate duplicated is_unique drop_duplicates unique nunique value_counts factorize
+csv read_csv read_table read_fwf to_csv
+excel read_excel to_excel
+window rolling expanding ewm
+time resample asfreq asof at_time between_time first last truncate
+types astype convert_dtypes infer_objects to_numeric to_datetime to_timedelta dtypes dtype select_dtypes
+index set_index reset_index reindex reindex_like rename_axis set_axis droplevel swaplevel reorder_levels
+json read_json to_json json_normalize
+bins cut qcut
+dummy get_dummies from_dummies
+filter query eval filter isin between where case_when mask clip
+stats corr corrwith cov autocorr
+validation
+position loc iloc iat at xs take get
+summary describe info memory_usage nbytes shape size ndim empty axes index columns keys
+change diff shift pct_change
+dates date_range bdate_range timedelta_range period_range interval_range infer_freq
+zones tz_convert tz_localize
+sql read_sql read_sql_query read_sql_table to_sql
+parquet read_parquet to_parquet
+html read_html to_html
+iteration items iterrows itertuples __iter__
+prefix add_prefix add_suffix rename
+sample head tail sample
+group groupby agg aggregate transform apply map applymap pipe
+train
+arithmetic radd rsub rdiv rmul rtruediv rfloordiv rpow rmod add sub div mul truediv floordiv pow mod __add__
+compare eq ne ge gt le lt equals compare
+totals sum prod product mean min max median mode quantile std sem var skew kurt kurtosis count idxmax idxmin argmax argmin
+running cumsum cumprod cummin cummax
+boolean all any bool
+feather read_feather to_feather
+orc read_orc to_orc
+stata read_stata to_stata
+pickle read_pickle to_pickle
+clipboard read_clipboard to_clipboard
+gbq read_gbq to_gbq
+hdf read_hdf to_hdf
+xml read_xml to_xml
+dict from_dict to_dict
+records from_records to_records
+plot plot hist boxplot
+array array __array__ to_numpy values ravel
+change_fields drop pop insert assign
+period to_period to_timestamp

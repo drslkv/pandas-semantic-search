@@ -1,0 +1,552 @@
+query_id,doc_id,evidence
+test-0000,pandas.merge,Merge DataFrame or named Series objects with a database-style join.
+test-0000,pandas.DataFrame.merge,Merge DataFrame or named Series objects with a database-style join.
+test-0001,pandas.merge_asof,Perform a merge by key distance.
+test-0002,pandas.merge_ordered,Perform a merge for ordered data with optional filling/interpolation.
+test-0003,pandas.DataFrame.join,Join columns of another DataFrame.
+test-0004,pandas.concat,Concatenate pandas objects along a particular axis.
+test-0005,pandas.DataFrame.align,Align two objects on their axes with the specified join method.
+test-0006,pandas.DataFrame.combine_first,Update null elements with value in the same location in other.
+test-0007,pandas.DataFrame.update,Modify in place using non-NA values from another DataFrame.
+test-0008,pandas.pivot,Return reshaped DataFrame organized by given index / column values.
+test-0008,pandas.DataFrame.pivot,Return reshaped DataFrame organized by given index / column values.
+test-0009,pandas.pivot_table,Create a spreadsheet-style pivot table as a DataFrame.
+test-0009,pandas.DataFrame.pivot_table,Create a spreadsheet-style pivot table as a DataFrame.
+test-0010,pandas.melt,"Unpivot a DataFrame from wide to long format, optionally leaving identifiers set."
+test-0010,pandas.DataFrame.melt,"Unpivot a DataFrame from wide to long format, optionally leaving identifiers set."
+test-0011,pandas.wide_to_long,Unpivot a DataFrame from wide to long format.
+test-0012,pandas.DataFrame.stack,Stack the prescribed level(s) from columns to index.
+test-0013,pandas.DataFrame.unstack,Pivot a level of the (necessarily hierarchical) index labels.
+test-0014,pandas.DataFrame.T,The transpose of the DataFrame.
+test-0014,pandas.DataFrame.transpose,Transpose index and columns.
+test-0015,pandas.crosstab,Compute a simple cross tabulation of two (or more) factors.
+test-0016,pandas.DataFrame.dropna,Remove missing values.
+test-0017,pandas.Series.fillna,Fill NA/NaN values using the specified method.
+test-0018,pandas.Series.interpolate,Fill NaN values using an interpolation method.
+test-0019,pandas.DataFrame.ffill,Fill NA/NaN values by propagating the last valid observation to next valid.
+test-0020,pandas.DataFrame.bfill,Fill NA/NaN values by using the next valid observation to fill the gap.
+test-0021,pandas.Series.isna,Detect missing values.
+test-0021,pandas.Series.isnull,Series.isnull is an alias for Series.isna.
+test-0021,pandas.isna,Detect missing values for an array-like object.
+test-0021,pandas.isnull,Detect missing values for an array-like object.
+test-0022,pandas.DataFrame.notna,Detect existing (non-missing) values.
+test-0022,pandas.DataFrame.notnull,DataFrame.notnull is an alias for DataFrame.notna.
+test-0022,pandas.notna,Detect non-missing values for an array-like object.
+test-0022,pandas.notnull,Detect non-missing values for an array-like object.
+test-0023,pandas.Series.first_valid_index,"Return index for first non-NA value or None, if no non-NA value is found."
+test-0024,pandas.DataFrame.last_valid_index,"Return index for last non-NA value or None, if no non-NA value is found."
+test-0025,pandas.Series.hasnans,Return True if there are any NaNs.
+test-0026,pandas.DataFrame.sort_values,Sort by the values along either axis.
+test-0027,pandas.DataFrame.sort_index,Sort object by labels (along an axis).
+test-0028,pandas.Series.rank,Compute numerical data ranks (1 through n) along axis.
+test-0029,pandas.DataFrame.nlargest,Return the first n rows ordered by columns in descending order.
+test-0030,pandas.Series.nsmallest,Return the smallest n elements.
+test-0031,pandas.Series.argsort,Return the integer indices that would sort the Series values.
+test-0032,pandas.Series.searchsorted,Find indices where elements should be inserted to maintain order.
+test-0033,pandas.Series.is_monotonic_decreasing,Return boolean if values in the object are monotonically decreasing.
+test-0034,pandas.DataFrame.duplicated,Return boolean Series denoting duplicate rows.
+test-0035,pandas.DataFrame.drop_duplicates,Return DataFrame with duplicate rows removed.
+test-0036,pandas.Series.unique,Return unique values of Series object.
+test-0036,pandas.unique,Return unique values based on a hash table.
+test-0037,pandas.Series.nunique,Return number of unique elements in the object.
+test-0038,pandas.DataFrame.value_counts,Return a Series containing the frequency of each distinct row in the Dataframe.
+test-0039,pandas.Series.factorize,Encode the object as an enumerated type or categorical variable.
+test-0039,pandas.factorize,Encode the object as an enumerated type or categorical variable.
+test-0040,pandas.Series.is_unique,Return boolean if values in the object are unique.
+test-0041,pandas.read_csv,Read a comma-separated values (csv) file into DataFrame.
+test-0041,pandas.read_table,Read general delimited file into DataFrame.
+test-0042,pandas.read_fwf,Read a table of fixed-width formatted lines into DataFrame.
+test-0043,pandas.DataFrame.to_csv,Write object to a comma-separated values (csv) file.
+test-0044,pandas.read_csv,Read a comma-separated values (csv) file into DataFrame.
+test-0045,pandas.Series.to_csv,Write object to a comma-separated values (csv) file.
+test-0046,pandas.read_excel,Read an Excel file into a pandas DataFrame.
+test-0047,pandas.DataFrame.to_excel,Write object to an Excel sheet.
+test-0048,pandas.Series.to_excel,Write object to an Excel sheet.
+test-0049,pandas.Series.rolling,Provide rolling window calculations.
+test-0050,pandas.DataFrame.expanding,Provide expanding window calculations.
+test-0051,pandas.Series.ewm,Provide exponentially weighted (EW) calculations.
+test-0052,pandas.DataFrame.rolling,Provide rolling window calculations.
+test-0053,pandas.DataFrame.ewm,Provide exponentially weighted (EW) calculations.
+test-0054,pandas.Series.resample,Resample time-series data.
+test-0055,pandas.DataFrame.asfreq,Convert time series to specified frequency.
+test-0056,pandas.DataFrame.between_time,"Select values between particular times of the day (e.g., 9:00-9:30 AM)."
+test-0057,pandas.Series.at_time,"Select values at particular time of day (e.g., 9:30AM)."
+test-0058,pandas.DataFrame.asof,Return the last row(s) without any NaNs before where.
+test-0059,pandas.Series.truncate,Truncate a Series or DataFrame before and after some index value.
+test-0060,pandas.to_numeric,Convert argument to a numeric type.
+test-0061,pandas.to_datetime,Convert argument to datetime.
+test-0062,pandas.to_timedelta,Convert argument to timedelta.
+test-0063,pandas.DataFrame.astype,Cast a pandas object to a specified dtype dtype.
+test-0064,pandas.DataFrame.convert_dtypes,Convert columns to the best possible dtypes using dtypes supporting pd.NA.
+test-0065,pandas.DataFrame.infer_objects,Attempt to infer better dtypes for object columns.
+test-0066,pandas.DataFrame.select_dtypes,Return a subset of the DataFrame's columns based on the column dtypes.
+test-0067,pandas.DataFrame.dtypes,Return the dtypes in the DataFrame.
+test-0068,pandas.Series.dtype,Return the dtype object of the underlying data.
+test-0069,pandas.DataFrame.set_index,Set the DataFrame index using existing columns.
+test-0070,pandas.DataFrame.reset_index,"Reset the index, or a level of it."
+test-0071,pandas.DataFrame.reindex,Conform DataFrame to new index with optional filling logic.
+test-0072,pandas.DataFrame.reindex_like,Return an object with matching indices as other object.
+test-0073,pandas.Series.rename_axis,Set the name of the axis for the index or columns.
+test-0074,pandas.DataFrame.droplevel,Return Series/DataFrame with requested index / column level(s) removed.
+test-0075,pandas.DataFrame.swaplevel,Swap levels i and j in a MultiIndex.
+test-0075,pandas.DataFrame.reorder_levels,Rearrange index levels using input order. May not drop or duplicate levels.
+test-0076,pandas.Series.reorder_levels,Rearrange index levels using input order.
+test-0077,pandas.json_normalize,Normalize semi-structured JSON data into a flat table.
+test-0078,pandas.read_json,Convert a JSON string to pandas object.
+test-0079,pandas.DataFrame.to_json,Convert the object to a JSON string.
+test-0080,pandas.Series.to_json,Convert the object to a JSON string.
+test-0081,pandas.cut,Bin values into discrete intervals.
+test-0082,pandas.qcut,Quantile-based discretization function.
+test-0083,pandas.cut,Bin values into discrete intervals.
+test-0084,pandas.get_dummies,Convert categorical variable into dummy/indicator variables.
+test-0085,pandas.from_dummies,Create a categorical DataFrame from a DataFrame of dummy variables.
+test-0086,pandas.get_dummies,Convert categorical variable into dummy/indicator variables.
+test-0087,pandas.DataFrame.query,Query the columns of a DataFrame with a boolean expression.
+test-0088,pandas.DataFrame.eval,Evaluate a string describing operations on DataFrame columns.
+test-0089,pandas.DataFrame.filter,Subset the dataframe rows or columns according to the specified index labels.
+test-0090,pandas.Series.isin,Whether elements in Series are contained in values.
+test-0091,pandas.Series.between,Return boolean Series equivalent to left <= series <= right.
+test-0092,pandas.DataFrame.where,Replace values where the condition is False.
+test-0093,pandas.Series.mask,Replace values where the condition is True.
+test-0094,pandas.DataFrame.clip,Trim values at input threshold(s).
+test-0095,pandas.Series.case_when,Replace values where the conditions are True.
+test-0096,pandas.DataFrame.corr,"Compute pairwise correlation of columns, excluding NA/null values."
+test-0097,pandas.DataFrame.corrwith,Compute pairwise correlation.
+test-0098,pandas.Series.autocorr,Compute the lag-N autocorrelation.
+test-0099,pandas.DataFrame.cov,"Compute pairwise covariance of columns, excluding NA/null values."
+validation-0100,pandas.DataFrame.iloc,Purely integer-location based indexing for selection by position.
+validation-0101,pandas.Series.loc,Access a group of rows and columns by label(s) or a boolean array.
+validation-0102,pandas.DataFrame.iat,Access a single value for a row/column pair by integer position.
+validation-0103,pandas.DataFrame.at,Access a single value for a row/column label pair.
+validation-0104,pandas.DataFrame.xs,Return cross-section from the Series/DataFrame.
+validation-0105,pandas.Series.take,Return the elements in the given *positional* indices along an axis.
+validation-0105,pandas.Series.iloc,Purely integer-location based indexing for selection by position.
+validation-0106,pandas.DataFrame.get,Get item from object for given key (ex: DataFrame column).
+validation-0107,pandas.DataFrame.describe,Generate descriptive statistics.
+validation-0108,pandas.DataFrame.info,Print a concise summary of a DataFrame.
+validation-0109,pandas.Series.memory_usage,Return the memory usage of the Series.
+validation-0110,pandas.DataFrame.shape,Return a tuple representing the dimensionality of the DataFrame.
+validation-0111,pandas.Series.size,Return the number of elements in the underlying data.
+validation-0112,pandas.DataFrame.empty,Indicator whether Series/DataFrame is empty.
+validation-0113,pandas.DataFrame.columns,The column labels of the DataFrame.
+validation-0113,pandas.DataFrame.keys,Get the 'info axis' (see Indexing for more).
+validation-0114,pandas.Series.index,The index (axis labels) of the Series.
+validation-0114,pandas.Series.keys,Return alias for index.
+validation-0115,pandas.DataFrame.ndim,Return an int representing the number of axes / array dimensions.
+validation-0116,pandas.Series.diff,First discrete difference of element.
+validation-0117,pandas.DataFrame.shift,Shift index by desired number of periods with an optional time freq.
+validation-0118,pandas.Series.pct_change,Fractional change between the current and a prior element.
+validation-0119,pandas.DataFrame.diff,First discrete difference of element.
+validation-0120,pandas.date_range,Return a fixed frequency DatetimeIndex.
+validation-0121,pandas.bdate_range,Return a fixed frequency DatetimeIndex with business day as the default.
+validation-0122,pandas.period_range,Return a fixed frequency PeriodIndex.
+validation-0123,pandas.timedelta_range,Return a fixed frequency TimedeltaIndex with day as the default.
+validation-0124,pandas.interval_range,Return a fixed frequency IntervalIndex.
+validation-0125,pandas.infer_freq,Infer the most likely frequency given the input index.
+validation-0126,pandas.DataFrame.tz_convert,Convert tz-aware axis to target time zone.
+validation-0127,pandas.Series.tz_localize,Localize tz-naive index of a Series or DataFrame to target time zone.
+validation-0128,pandas.DataFrame.tz_localize,Localize tz-naive index of a Series or DataFrame to target time zone.
+validation-0129,pandas.read_sql_query,Read SQL query into a DataFrame.
+validation-0129,pandas.read_sql,Read SQL query or database table into a DataFrame.
+validation-0130,pandas.read_sql_table,Read SQL database table into a DataFrame.
+validation-0130,pandas.read_sql,Read SQL query or database table into a DataFrame.
+validation-0131,pandas.DataFrame.to_sql,Write records stored in a DataFrame to a SQL database.
+validation-0132,pandas.Series.to_sql,Write records stored in a DataFrame to a SQL database.
+validation-0133,pandas.read_parquet,"Load a parquet object from the file path, returning a DataFrame."
+validation-0134,pandas.DataFrame.to_parquet,Write a DataFrame to the binary parquet format.
+validation-0135,pandas.read_parquet,"Load a parquet object from the file path, returning a DataFrame."
+validation-0136,pandas.read_html,Read HTML tables into a list of DataFrame objects.
+validation-0137,pandas.DataFrame.to_html,Render a DataFrame as an HTML table.
+validation-0138,pandas.DataFrame.to_html,Render a DataFrame as an HTML table.
+validation-0139,pandas.DataFrame.iterrows,"Iterate over DataFrame rows as (index, Series) pairs."
+validation-0140,pandas.DataFrame.itertuples,Iterate over DataFrame rows as namedtuples.
+validation-0141,pandas.DataFrame.items,"Iterate over (column name, Series) pairs."
+validation-0142,pandas.Series.items,"Lazily iterate over (index, value) tuples."
+validation-0143,pandas.DataFrame.add_prefix,Prefix labels with string prefix.
+validation-0144,pandas.Series.add_suffix,Suffix labels with string suffix.
+validation-0145,pandas.DataFrame.rename,Rename columns or index labels.
+validation-0146,pandas.Series.rename,Alter Series index labels or name.
+validation-0147,pandas.DataFrame.head,Return the first n rows.
+validation-0148,pandas.Series.tail,Return the last n rows.
+validation-0149,pandas.DataFrame.sample,Return a random sample of items from an axis of object.
+validation-0150,pandas.Series.sample,Return a random sample of items from an axis of object.
+validation-0151,pandas.DataFrame.groupby,Group DataFrame using a mapper or by a Series of columns.
+validation-0152,pandas.DataFrame.agg,Aggregate using one or more operations over the specified axis.
+validation-0152,pandas.DataFrame.aggregate,Aggregate using one or more operations over the specified axis.
+validation-0153,pandas.Series.transform,Call func on self producing a Series with the same axis shape as self.
+validation-0154,pandas.DataFrame.apply,Apply a function along an axis of the DataFrame.
+validation-0155,pandas.Series.map,Map values of Series according to an input mapping or function.
+validation-0156,pandas.DataFrame.map,Apply a function to a Dataframe elementwise.
+validation-0156,pandas.DataFrame.applymap,Apply a function to a Dataframe elementwise.
+validation-0157,pandas.DataFrame.pipe,Apply chainable functions that expect Series or DataFrames.
+validation-0158,pandas.Series.groupby,Group Series using a mapper or by a Series of columns.
+validation-0159,pandas.Series.agg,Aggregate using one or more operations over the specified axis.
+validation-0159,pandas.Series.aggregate,Aggregate using one or more operations over the specified axis.
+train-0160,pandas.DataFrame.abs,Return a Series/DataFrame with absolute numeric value of each element.
+train-0161,pandas.DataFrame.abs,Return a Series/DataFrame with absolute numeric value of each element.
+train-0162,pandas.DataFrame.add,"Get Addition of dataframe and other, element-wise (binary operator add)."
+train-0163,pandas.DataFrame.add,"Get Addition of dataframe and other, element-wise (binary operator add)."
+train-0164,pandas.DataFrame.all,"Return whether all elements are True, potentially over an axis."
+train-0165,pandas.DataFrame.all,"Return whether all elements are True, potentially over an axis."
+train-0166,pandas.DataFrame.any,"Return whether any element is True, potentially over an axis."
+train-0167,pandas.DataFrame.any,"Return whether any element is True, potentially over an axis."
+train-0168,pandas.DataFrame.assign,Assign new columns to a DataFrame.
+train-0169,pandas.DataFrame.assign,Assign new columns to a DataFrame.
+train-0170,pandas.DataFrame.attrs,Dictionary of global attributes of this dataset.
+train-0171,pandas.DataFrame.attrs,Dictionary of global attributes of this dataset.
+train-0172,pandas.DataFrame.bool,Return the bool of a single element Series or DataFrame.
+train-0173,pandas.DataFrame.bool,Return the bool of a single element Series or DataFrame.
+train-0174,pandas.DataFrame.boxplot,Make a box plot from DataFrame columns.
+train-0175,pandas.DataFrame.boxplot,Make a box plot from DataFrame columns.
+train-0176,pandas.DataFrame.compare,Compare to another DataFrame and show the differences.
+train-0177,pandas.DataFrame.compare,Compare to another DataFrame and show the differences.
+train-0178,pandas.DataFrame.copy,Make a copy of this object's indices and data.
+train-0179,pandas.DataFrame.copy,Make a copy of this object's indices and data.
+train-0180,pandas.DataFrame.count,Count non-NA cells for each column or row.
+train-0181,pandas.DataFrame.count,Count non-NA cells for each column or row.
+train-0182,pandas.DataFrame.cummax,Return cumulative maximum over a DataFrame or Series axis.
+train-0183,pandas.DataFrame.cummax,Return cumulative maximum over a DataFrame or Series axis.
+train-0184,pandas.DataFrame.cummin,Return cumulative minimum over a DataFrame or Series axis.
+train-0185,pandas.DataFrame.cummin,Return cumulative minimum over a DataFrame or Series axis.
+train-0186,pandas.DataFrame.cumprod,Return cumulative product over a DataFrame or Series axis.
+train-0187,pandas.DataFrame.cumprod,Return cumulative product over a DataFrame or Series axis.
+train-0188,pandas.DataFrame.cumsum,Return cumulative sum over a DataFrame or Series axis.
+train-0189,pandas.DataFrame.cumsum,Return cumulative sum over a DataFrame or Series axis.
+train-0190,pandas.DataFrame.div,"Get Floating division of dataframe and other, element-wise (binary operator truediv)."
+train-0190,pandas.DataFrame.truediv,"Get Floating division of dataframe and other, element-wise (binary operator truediv)."
+train-0191,pandas.DataFrame.div,"Get Floating division of dataframe and other, element-wise (binary operator truediv)."
+train-0192,pandas.DataFrame.dot,Compute the matrix multiplication between the DataFrame and other.
+train-0193,pandas.DataFrame.dot,Compute the matrix multiplication between the DataFrame and other.
+train-0194,pandas.DataFrame.drop,Drop specified labels from rows or columns.
+train-0195,pandas.DataFrame.drop,Drop specified labels from rows or columns.
+train-0196,pandas.DataFrame.eq,"Get Equal to of dataframe and other, element-wise (binary operator eq)."
+train-0197,pandas.DataFrame.eq,"Get Equal to of dataframe and other, element-wise (binary operator eq)."
+train-0198,pandas.DataFrame.equals,Test whether two objects contain the same elements.
+train-0199,pandas.DataFrame.equals,Test whether two objects contain the same elements.
+train-0200,pandas.DataFrame.floordiv,"Get Integer division of dataframe and other, element-wise (binary operator floordiv)."
+train-0201,pandas.DataFrame.floordiv,"Get Integer division of dataframe and other, element-wise (binary operator floordiv)."
+train-0202,pandas.DataFrame.from_dict,Construct DataFrame from dict of array-like or dicts.
+train-0203,pandas.DataFrame.from_dict,Construct DataFrame from dict of array-like or dicts.
+train-0204,pandas.DataFrame.from_records,Convert structured or record ndarray to DataFrame.
+train-0205,pandas.DataFrame.from_records,Convert structured or record ndarray to DataFrame.
+train-0206,pandas.DataFrame.ge,"Get Greater than or equal to of dataframe and other, element-wise (binary operator ge)."
+train-0207,pandas.DataFrame.ge,"Get Greater than or equal to of dataframe and other, element-wise (binary operator ge)."
+train-0208,pandas.DataFrame.gt,"Get Greater than of dataframe and other, element-wise (binary operator gt)."
+train-0209,pandas.DataFrame.gt,"Get Greater than of dataframe and other, element-wise (binary operator gt)."
+train-0210,pandas.DataFrame.hist,Make a histogram of the DataFrame's columns.
+train-0211,pandas.DataFrame.hist,Make a histogram of the DataFrame's columns.
+train-0212,pandas.DataFrame.idxmax,Return index of first occurrence of maximum over requested axis.
+train-0213,pandas.DataFrame.idxmax,Return index of first occurrence of maximum over requested axis.
+train-0214,pandas.DataFrame.idxmin,Return index of first occurrence of minimum over requested axis.
+train-0215,pandas.DataFrame.idxmin,Return index of first occurrence of minimum over requested axis.
+train-0216,pandas.DataFrame.insert,Insert column into DataFrame at specified location.
+train-0217,pandas.DataFrame.insert,Insert column into DataFrame at specified location.
+train-0218,pandas.DataFrame.kurt,Return unbiased kurtosis over requested axis.
+train-0218,pandas.DataFrame.kurtosis,Return unbiased kurtosis over requested axis.
+train-0219,pandas.DataFrame.kurt,Return unbiased kurtosis over requested axis.
+train-0220,pandas.DataFrame.le,"Get Less than or equal to of dataframe and other, element-wise (binary operator le)."
+train-0221,pandas.DataFrame.le,"Get Less than or equal to of dataframe and other, element-wise (binary operator le)."
+train-0222,pandas.DataFrame.lt,"Get Less than of dataframe and other, element-wise (binary operator lt)."
+train-0223,pandas.DataFrame.lt,"Get Less than of dataframe and other, element-wise (binary operator lt)."
+train-0224,pandas.DataFrame.max,Return the maximum of the values over the requested axis.
+train-0225,pandas.DataFrame.max,Return the maximum of the values over the requested axis.
+train-0226,pandas.DataFrame.mean,Return the mean of the values over the requested axis.
+train-0227,pandas.DataFrame.mean,Return the mean of the values over the requested axis.
+train-0228,pandas.DataFrame.median,Return the median of the values over the requested axis.
+train-0229,pandas.DataFrame.median,Return the median of the values over the requested axis.
+train-0230,pandas.DataFrame.min,Return the minimum of the values over the requested axis.
+train-0231,pandas.DataFrame.min,Return the minimum of the values over the requested axis.
+train-0232,pandas.DataFrame.mod,"Get Modulo of dataframe and other, element-wise (binary operator mod)."
+train-0233,pandas.DataFrame.mod,"Get Modulo of dataframe and other, element-wise (binary operator mod)."
+train-0234,pandas.DataFrame.mode,Get the mode(s) of each element along the selected axis.
+train-0235,pandas.DataFrame.mode,Get the mode(s) of each element along the selected axis.
+train-0236,pandas.DataFrame.mul,"Get Multiplication of dataframe and other, element-wise (binary operator mul)."
+train-0237,pandas.DataFrame.mul,"Get Multiplication of dataframe and other, element-wise (binary operator mul)."
+train-0238,pandas.DataFrame.ne,"Get Not equal to of dataframe and other, element-wise (binary operator ne)."
+train-0239,pandas.DataFrame.ne,"Get Not equal to of dataframe and other, element-wise (binary operator ne)."
+train-0240,pandas.DataFrame.plot,Make plots of Series or DataFrame.
+train-0241,pandas.DataFrame.plot,Make plots of Series or DataFrame.
+train-0242,pandas.DataFrame.pop,Return item and drop from frame. Raise KeyError if not found.
+train-0243,pandas.DataFrame.pop,Return item and drop from frame. Raise KeyError if not found.
+train-0244,pandas.DataFrame.pow,"Get Exponential power of dataframe and other, element-wise (binary operator pow)."
+train-0245,pandas.DataFrame.pow,"Get Exponential power of dataframe and other, element-wise (binary operator pow)."
+train-0246,pandas.DataFrame.prod,Return the product of the values over the requested axis.
+train-0246,pandas.DataFrame.product,Return the product of the values over the requested axis.
+train-0247,pandas.DataFrame.prod,Return the product of the values over the requested axis.
+train-0248,pandas.DataFrame.quantile,Return values at the given quantile over requested axis.
+train-0249,pandas.DataFrame.quantile,Return values at the given quantile over requested axis.
+train-0250,pandas.DataFrame.radd,"Get Addition of dataframe and other, element-wise (binary operator radd)."
+train-0251,pandas.DataFrame.radd,"Get Addition of dataframe and other, element-wise (binary operator radd)."
+train-0252,pandas.DataFrame.rdiv,"Get Floating division of dataframe and other, element-wise (binary operator rtruediv)."
+train-0252,pandas.DataFrame.rtruediv,"Get Floating division of dataframe and other, element-wise (binary operator rtruediv)."
+train-0253,pandas.DataFrame.rdiv,"Get Floating division of dataframe and other, element-wise (binary operator rtruediv)."
+train-0254,pandas.DataFrame.replace,Replace values given in to_replace with value.
+train-0255,pandas.DataFrame.replace,Replace values given in to_replace with value.
+train-0256,pandas.DataFrame.rfloordiv,"Get Integer division of dataframe and other, element-wise (binary operator rfloordiv)."
+train-0257,pandas.DataFrame.rfloordiv,"Get Integer division of dataframe and other, element-wise (binary operator rfloordiv)."
+train-0258,pandas.DataFrame.rmod,"Get Modulo of dataframe and other, element-wise (binary operator rmod)."
+train-0259,pandas.DataFrame.rmod,"Get Modulo of dataframe and other, element-wise (binary operator rmod)."
+train-0260,pandas.DataFrame.rmul,"Get Multiplication of dataframe and other, element-wise (binary operator rmul)."
+train-0261,pandas.DataFrame.rmul,"Get Multiplication of dataframe and other, element-wise (binary operator rmul)."
+train-0262,pandas.DataFrame.round,Round a DataFrame to a variable number of decimal places.
+train-0263,pandas.DataFrame.round,Round a DataFrame to a variable number of decimal places.
+train-0264,pandas.DataFrame.rpow,"Get Exponential power of dataframe and other, element-wise (binary operator rpow)."
+train-0265,pandas.DataFrame.rpow,"Get Exponential power of dataframe and other, element-wise (binary operator rpow)."
+train-0266,pandas.DataFrame.rsub,"Get Subtraction of dataframe and other, element-wise (binary operator rsub)."
+train-0267,pandas.DataFrame.rsub,"Get Subtraction of dataframe and other, element-wise (binary operator rsub)."
+train-0268,pandas.DataFrame.sem,Return unbiased standard error of the mean over requested axis.
+train-0269,pandas.DataFrame.sem,Return unbiased standard error of the mean over requested axis.
+train-0270,pandas.DataFrame.set_flags,Return a new object with updated flags.
+train-0271,pandas.DataFrame.set_flags,Return a new object with updated flags.
+train-0272,pandas.DataFrame.skew,Return unbiased skew over requested axis.
+train-0273,pandas.DataFrame.skew,Return unbiased skew over requested axis.
+train-0274,pandas.DataFrame.sparse,DataFrame accessor for sparse data.
+train-0275,pandas.DataFrame.sparse,DataFrame accessor for sparse data.
+train-0276,pandas.DataFrame.squeeze,Squeeze 1 dimensional axis objects into scalars.
+train-0277,pandas.DataFrame.squeeze,Squeeze 1 dimensional axis objects into scalars.
+train-0278,pandas.DataFrame.std,Return sample standard deviation over requested axis.
+train-0279,pandas.DataFrame.std,Return sample standard deviation over requested axis.
+train-0280,pandas.DataFrame.style,Returns a Styler object.
+train-0281,pandas.DataFrame.style,Returns a Styler object.
+train-0282,pandas.DataFrame.sub,"Get Subtraction of dataframe and other, element-wise (binary operator sub)."
+train-0283,pandas.DataFrame.sub,"Get Subtraction of dataframe and other, element-wise (binary operator sub)."
+train-0284,pandas.DataFrame.sum,Return the sum of the values over the requested axis.
+train-0285,pandas.DataFrame.sum,Return the sum of the values over the requested axis.
+train-0286,pandas.DataFrame.to_clipboard,Copy object to the system clipboard.
+train-0287,pandas.DataFrame.to_clipboard,Copy object to the system clipboard.
+train-0288,pandas.DataFrame.to_dict,Convert the DataFrame to a dictionary.
+train-0289,pandas.DataFrame.to_dict,Convert the DataFrame to a dictionary.
+train-0290,pandas.DataFrame.to_feather,Write a DataFrame to the binary Feather format.
+train-0291,pandas.DataFrame.to_feather,Write a DataFrame to the binary Feather format.
+train-0292,pandas.DataFrame.to_gbq,Write a DataFrame to a Google BigQuery table.
+train-0293,pandas.DataFrame.to_gbq,Write a DataFrame to a Google BigQuery table.
+train-0294,pandas.DataFrame.to_hdf,Write the contained data to an HDF5 file using HDFStore.
+train-0295,pandas.DataFrame.to_hdf,Write the contained data to an HDF5 file using HDFStore.
+train-0296,pandas.DataFrame.to_latex,"Render object to a LaTeX tabular, longtable, or nested table."
+train-0297,pandas.DataFrame.to_latex,"Render object to a LaTeX tabular, longtable, or nested table."
+train-0298,pandas.DataFrame.to_markdown,Print DataFrame in Markdown-friendly format.
+train-0299,pandas.DataFrame.to_markdown,Print DataFrame in Markdown-friendly format.
+train-0300,pandas.DataFrame.to_numpy,Convert the DataFrame to a NumPy array.
+train-0301,pandas.DataFrame.to_numpy,Convert the DataFrame to a NumPy array.
+train-0302,pandas.DataFrame.to_orc,Write a DataFrame to the ORC format.
+train-0303,pandas.DataFrame.to_orc,Write a DataFrame to the ORC format.
+train-0304,pandas.DataFrame.to_period,Convert DataFrame from DatetimeIndex to PeriodIndex.
+train-0305,pandas.DataFrame.to_period,Convert DataFrame from DatetimeIndex to PeriodIndex.
+train-0306,pandas.DataFrame.to_pickle,Pickle (serialize) object to file.
+train-0307,pandas.DataFrame.to_pickle,Pickle (serialize) object to file.
+train-0308,pandas.DataFrame.to_records,Convert DataFrame to a NumPy record array.
+train-0309,pandas.DataFrame.to_records,Convert DataFrame to a NumPy record array.
+train-0310,pandas.DataFrame.to_stata,Export DataFrame object to Stata dta format.
+train-0311,pandas.DataFrame.to_stata,Export DataFrame object to Stata dta format.
+train-0312,pandas.DataFrame.to_string,Render a DataFrame to a console-friendly tabular output.
+train-0313,pandas.DataFrame.to_string,Render a DataFrame to a console-friendly tabular output.
+train-0314,pandas.DataFrame.to_timestamp,"Cast to DatetimeIndex of timestamps, at *beginning* of period."
+train-0315,pandas.DataFrame.to_timestamp,"Cast to DatetimeIndex of timestamps, at *beginning* of period."
+train-0316,pandas.DataFrame.to_xarray,Return an xarray object from the pandas object.
+train-0317,pandas.DataFrame.to_xarray,Return an xarray object from the pandas object.
+train-0318,pandas.DataFrame.to_xml,Render a DataFrame to an XML document.
+train-0319,pandas.DataFrame.to_xml,Render a DataFrame to an XML document.
+train-0320,pandas.DataFrame.values,Return a Numpy representation of the DataFrame.
+train-0321,pandas.DataFrame.values,Return a Numpy representation of the DataFrame.
+train-0322,pandas.DataFrame.var,Return unbiased variance over requested axis.
+train-0323,pandas.DataFrame.var,Return unbiased variance over requested axis.
+train-0324,pandas.Series.abs,Return a Series/DataFrame with absolute numeric value of each element.
+train-0325,pandas.Series.abs,Return a Series/DataFrame with absolute numeric value of each element.
+train-0326,pandas.Series.add,"Return Addition of series and other, element-wise (binary operator add)."
+train-0327,pandas.Series.add,"Return Addition of series and other, element-wise (binary operator add)."
+train-0328,pandas.Series.all,"Return whether all elements are True, potentially over an axis."
+train-0329,pandas.Series.all,"Return whether all elements are True, potentially over an axis."
+train-0330,pandas.Series.any,"Return whether any element is True, potentially over an axis."
+train-0331,pandas.Series.any,"Return whether any element is True, potentially over an axis."
+train-0332,pandas.Series.argmax,Return int position of the largest value in the Series.
+train-0333,pandas.Series.argmax,Return int position of the largest value in the Series.
+train-0334,pandas.Series.argmin,Return int position of the smallest value in the Series.
+train-0335,pandas.Series.argmin,Return int position of the smallest value in the Series.
+train-0336,pandas.Series.array,The ExtensionArray of the data backing this Series or Index.
+train-0337,pandas.Series.array,The ExtensionArray of the data backing this Series or Index.
+train-0338,pandas.Series.attrs,Dictionary of global attributes of this dataset.
+train-0339,pandas.Series.attrs,Dictionary of global attributes of this dataset.
+train-0340,pandas.Series.bool,Return the bool of a single element Series or DataFrame.
+train-0341,pandas.Series.bool,Return the bool of a single element Series or DataFrame.
+train-0342,pandas.Series.cat,Accessor object for categorical properties of the Series values.
+train-0343,pandas.Series.cat,Accessor object for categorical properties of the Series values.
+train-0344,pandas.Series.compare,Compare to another Series and show the differences.
+train-0345,pandas.Series.compare,Compare to another Series and show the differences.
+train-0346,pandas.Series.copy,Make a copy of this object's indices and data.
+train-0347,pandas.Series.copy,Make a copy of this object's indices and data.
+train-0348,pandas.Series.count,Return number of non-NA/null observations in the Series.
+train-0349,pandas.Series.count,Return number of non-NA/null observations in the Series.
+train-0350,pandas.Series.cummax,Return cumulative maximum over a DataFrame or Series axis.
+train-0351,pandas.Series.cummax,Return cumulative maximum over a DataFrame or Series axis.
+train-0352,pandas.Series.cummin,Return cumulative minimum over a DataFrame or Series axis.
+train-0353,pandas.Series.cummin,Return cumulative minimum over a DataFrame or Series axis.
+train-0354,pandas.Series.cumprod,Return cumulative product over a DataFrame or Series axis.
+train-0355,pandas.Series.cumprod,Return cumulative product over a DataFrame or Series axis.
+train-0356,pandas.Series.cumsum,Return cumulative sum over a DataFrame or Series axis.
+train-0357,pandas.Series.cumsum,Return cumulative sum over a DataFrame or Series axis.
+train-0358,pandas.Series.div,"Return Floating division of series and other, element-wise (binary operator truediv)."
+train-0358,pandas.Series.truediv,"Return Floating division of series and other, element-wise (binary operator truediv)."
+train-0359,pandas.Series.div,"Return Floating division of series and other, element-wise (binary operator truediv)."
+train-0360,pandas.Series.dot,Compute the dot product between the Series and the columns of other.
+train-0361,pandas.Series.dot,Compute the dot product between the Series and the columns of other.
+train-0362,pandas.Series.drop,Return Series with specified index labels removed.
+train-0363,pandas.Series.drop,Return Series with specified index labels removed.
+train-0364,pandas.Series.dt,Accessor object for datetimelike properties of the Series values.
+train-0365,pandas.Series.dt,Accessor object for datetimelike properties of the Series values.
+train-0366,pandas.Series.eq,"Return Equal to of series and other, element-wise (binary operator eq)."
+train-0367,pandas.Series.eq,"Return Equal to of series and other, element-wise (binary operator eq)."
+train-0368,pandas.Series.equals,Test whether two objects contain the same elements.
+train-0369,pandas.Series.equals,Test whether two objects contain the same elements.
+train-0370,pandas.Series.flags,Get the properties associated with this pandas object.
+train-0371,pandas.Series.flags,Get the properties associated with this pandas object.
+train-0372,pandas.Series.floordiv,"Return Integer division of series and other, element-wise (binary operator floordiv)."
+train-0373,pandas.Series.floordiv,"Return Integer division of series and other, element-wise (binary operator floordiv)."
+train-0374,pandas.Series.ge,"Return Greater than or equal to of series and other, element-wise (binary operator ge)."
+train-0375,pandas.Series.ge,"Return Greater than or equal to of series and other, element-wise (binary operator ge)."
+train-0376,pandas.Series.gt,"Return Greater than of series and other, element-wise (binary operator gt)."
+train-0377,pandas.Series.gt,"Return Greater than of series and other, element-wise (binary operator gt)."
+train-0378,pandas.Series.hist,Draw histogram of the input series using matplotlib.
+train-0379,pandas.Series.hist,Draw histogram of the input series using matplotlib.
+train-0380,pandas.Series.idxmax,Return the row label of the maximum value.
+train-0381,pandas.Series.idxmax,Return the row label of the maximum value.
+train-0382,pandas.Series.idxmin,Return the row label of the minimum value.
+train-0383,pandas.Series.idxmin,Return the row label of the minimum value.
+train-0384,pandas.Series.item,Return the first element of the underlying data as a Python scalar.
+train-0385,pandas.Series.item,Return the first element of the underlying data as a Python scalar.
+train-0386,pandas.Series.kurt,Return unbiased kurtosis over requested axis.
+train-0386,pandas.Series.kurtosis,Return unbiased kurtosis over requested axis.
+train-0387,pandas.Series.kurt,Return unbiased kurtosis over requested axis.
+train-0388,pandas.Series.le,"Return Less than or equal to of series and other, element-wise (binary operator le)."
+train-0389,pandas.Series.le,"Return Less than or equal to of series and other, element-wise (binary operator le)."
+train-0390,pandas.Series.lt,"Return Less than of series and other, element-wise (binary operator lt)."
+train-0391,pandas.Series.lt,"Return Less than of series and other, element-wise (binary operator lt)."
+train-0392,pandas.Series.max,Return the maximum of the values over the requested axis.
+train-0393,pandas.Series.max,Return the maximum of the values over the requested axis.
+train-0394,pandas.Series.mean,Return the mean of the values over the requested axis.
+train-0395,pandas.Series.mean,Return the mean of the values over the requested axis.
+train-0396,pandas.Series.median,Return the median of the values over the requested axis.
+train-0397,pandas.Series.median,Return the median of the values over the requested axis.
+train-0398,pandas.Series.min,Return the minimum of the values over the requested axis.
+train-0399,pandas.Series.min,Return the minimum of the values over the requested axis.
+train-0400,pandas.Series.mod,"Return Modulo of series and other, element-wise (binary operator mod)."
+train-0401,pandas.Series.mod,"Return Modulo of series and other, element-wise (binary operator mod)."
+train-0402,pandas.Series.mode,Return the mode(s) of the Series.
+train-0403,pandas.Series.mode,Return the mode(s) of the Series.
+train-0404,pandas.Series.mul,"Return Multiplication of series and other, element-wise (binary operator mul)."
+train-0405,pandas.Series.mul,"Return Multiplication of series and other, element-wise (binary operator mul)."
+train-0406,pandas.Series.name,Return the name of the Series.
+train-0407,pandas.Series.name,Return the name of the Series.
+train-0408,pandas.Series.ne,"Return Not equal to of series and other, element-wise (binary operator ne)."
+train-0409,pandas.Series.ne,"Return Not equal to of series and other, element-wise (binary operator ne)."
+train-0410,pandas.Series.plot,Make plots of Series or DataFrame.
+train-0411,pandas.Series.plot,Make plots of Series or DataFrame.
+train-0412,pandas.Series.pop,Return item and drops from series. Raise KeyError if not found.
+train-0413,pandas.Series.pop,Return item and drops from series. Raise KeyError if not found.
+train-0414,pandas.Series.pow,"Return Exponential power of series and other, element-wise (binary operator pow)."
+train-0415,pandas.Series.pow,"Return Exponential power of series and other, element-wise (binary operator pow)."
+train-0416,pandas.Series.prod,Return the product of the values over the requested axis.
+train-0416,pandas.Series.product,Return the product of the values over the requested axis.
+train-0417,pandas.Series.prod,Return the product of the values over the requested axis.
+train-0418,pandas.Series.quantile,Return value at the given quantile.
+train-0419,pandas.Series.quantile,Return value at the given quantile.
+train-0420,pandas.Series.radd,"Return Addition of series and other, element-wise (binary operator radd)."
+train-0421,pandas.Series.radd,"Return Addition of series and other, element-wise (binary operator radd)."
+train-0422,pandas.Series.ravel,Return the flattened underlying data as an ndarray or ExtensionArray.
+train-0423,pandas.Series.ravel,Return the flattened underlying data as an ndarray or ExtensionArray.
+train-0424,pandas.Series.rdiv,"Return Floating division of series and other, element-wise (binary operator rtruediv)."
+train-0424,pandas.Series.rtruediv,"Return Floating division of series and other, element-wise (binary operator rtruediv)."
+train-0425,pandas.Series.rdiv,"Return Floating division of series and other, element-wise (binary operator rtruediv)."
+train-0426,pandas.Series.repeat,Repeat elements of a Series.
+train-0427,pandas.Series.repeat,Repeat elements of a Series.
+train-0428,pandas.Series.replace,Replace values given in to_replace with value.
+train-0429,pandas.Series.replace,Replace values given in to_replace with value.
+train-0430,pandas.Series.rfloordiv,"Return Integer division of series and other, element-wise (binary operator rfloordiv)."
+train-0431,pandas.Series.rfloordiv,"Return Integer division of series and other, element-wise (binary operator rfloordiv)."
+train-0432,pandas.Series.rmod,"Return Modulo of series and other, element-wise (binary operator rmod)."
+train-0433,pandas.Series.rmod,"Return Modulo of series and other, element-wise (binary operator rmod)."
+train-0434,pandas.Series.rmul,"Return Multiplication of series and other, element-wise (binary operator rmul)."
+train-0435,pandas.Series.rmul,"Return Multiplication of series and other, element-wise (binary operator rmul)."
+train-0436,pandas.Series.round,Round each value in a Series to the given number of decimals.
+train-0437,pandas.Series.round,Round each value in a Series to the given number of decimals.
+train-0438,pandas.Series.rpow,"Return Exponential power of series and other, element-wise (binary operator rpow)."
+train-0439,pandas.Series.rpow,"Return Exponential power of series and other, element-wise (binary operator rpow)."
+train-0440,pandas.Series.rsub,"Return Subtraction of series and other, element-wise (binary operator rsub)."
+train-0441,pandas.Series.rsub,"Return Subtraction of series and other, element-wise (binary operator rsub)."
+train-0442,pandas.Series.sem,Return unbiased standard error of the mean over requested axis.
+train-0443,pandas.Series.sem,Return unbiased standard error of the mean over requested axis.
+train-0444,pandas.Series.set_flags,Return a new object with updated flags.
+train-0445,pandas.Series.set_flags,Return a new object with updated flags.
+train-0446,pandas.Series.skew,Return unbiased skew over requested axis.
+train-0447,pandas.Series.skew,Return unbiased skew over requested axis.
+train-0448,pandas.Series.sparse,Accessor for SparseSparse from other sparse matrix data types.
+train-0449,pandas.Series.sparse,Accessor for SparseSparse from other sparse matrix data types.
+train-0450,pandas.Series.squeeze,Squeeze 1 dimensional axis objects into scalars.
+train-0451,pandas.Series.squeeze,Squeeze 1 dimensional axis objects into scalars.
+train-0452,pandas.Series.std,Return sample standard deviation over requested axis.
+train-0453,pandas.Series.std,Return sample standard deviation over requested axis.
+train-0454,pandas.Series.str,Vectorized string functions for Series and Index.
+train-0455,pandas.Series.str,Vectorized string functions for Series and Index.
+train-0456,pandas.Series.sub,"Return Subtraction of series and other, element-wise (binary operator sub)."
+train-0457,pandas.Series.sub,"Return Subtraction of series and other, element-wise (binary operator sub)."
+train-0458,pandas.Series.sum,Return the sum of the values over the requested axis.
+train-0459,pandas.Series.sum,Return the sum of the values over the requested axis.
+train-0460,pandas.Series.to_clipboard,Copy object to the system clipboard.
+train-0461,pandas.Series.to_clipboard,Copy object to the system clipboard.
+train-0462,pandas.Series.to_dict,Convert Series to {label -> value} dict or dict-like object.
+train-0463,pandas.Series.to_dict,Convert Series to {label -> value} dict or dict-like object.
+train-0464,pandas.Series.to_frame,Convert Series to DataFrame.
+train-0465,pandas.Series.to_frame,Convert Series to DataFrame.
+train-0466,pandas.Series.to_hdf,Write the contained data to an HDF5 file using HDFStore.
+train-0467,pandas.Series.to_hdf,Write the contained data to an HDF5 file using HDFStore.
+train-0468,pandas.Series.to_latex,"Render object to a LaTeX tabular, longtable, or nested table."
+train-0469,pandas.Series.to_latex,"Render object to a LaTeX tabular, longtable, or nested table."
+train-0470,pandas.Series.to_list,Return a list of the values.
+train-0471,pandas.Series.to_list,Return a list of the values.
+train-0472,pandas.Series.to_markdown,Print Series in Markdown-friendly format.
+train-0473,pandas.Series.to_markdown,Print Series in Markdown-friendly format.
+train-0474,pandas.Series.to_numpy,A NumPy ndarray representing the values in this Series or Index.
+train-0475,pandas.Series.to_numpy,A NumPy ndarray representing the values in this Series or Index.
+train-0476,pandas.Series.to_period,Convert Series from DatetimeIndex to PeriodIndex.
+train-0477,pandas.Series.to_period,Convert Series from DatetimeIndex to PeriodIndex.
+train-0478,pandas.Series.to_pickle,Pickle (serialize) object to file.
+train-0479,pandas.Series.to_pickle,Pickle (serialize) object to file.
+train-0480,pandas.Series.to_string,Render a string representation of the Series.
+train-0481,pandas.Series.to_string,Render a string representation of the Series.
+train-0482,pandas.Series.to_timestamp,"Cast to DatetimeIndex of Timestamps, at *beginning* of period."
+train-0483,pandas.Series.to_timestamp,"Cast to DatetimeIndex of Timestamps, at *beginning* of period."
+train-0484,pandas.Series.to_xarray,Return an xarray object from the pandas object.
+train-0485,pandas.Series.to_xarray,Return an xarray object from the pandas object.
+train-0486,pandas.Series.values,Return Series as ndarray or ndarray-like depending on the dtype.
+train-0487,pandas.Series.values,Return Series as ndarray or ndarray-like depending on the dtype.
+train-0488,pandas.Series.var,Return unbiased variance over requested axis.
+train-0489,pandas.Series.var,Return unbiased variance over requested axis.
+train-0490,pandas.Series.view,Create a new view of the Series.
+train-0491,pandas.Series.view,Create a new view of the Series.
+train-0492,pandas.array,Create an array.
+train-0493,pandas.array,Create an array.
+train-0494,pandas.read_clipboard,Read text from clipboard and pass to pandas.read_csv.
+train-0495,pandas.read_clipboard,Read text from clipboard and pass to pandas.read_csv.
+train-0496,pandas.read_feather,Load a feather-format object from the file path.
+train-0497,pandas.read_feather,Load a feather-format object from the file path.
+train-0498,pandas.read_gbq,Load data from Google BigQuery.
+train-0499,pandas.read_gbq,Load data from Google BigQuery.
+train-0500,pandas.read_hdf,"Read from the store, close it if we opened it."
+train-0501,pandas.read_hdf,"Read from the store, close it if we opened it."
+train-0502,pandas.read_orc,"Load an ORC object from the file path, returning a DataFrame."
+train-0503,pandas.read_orc,"Load an ORC object from the file path, returning a DataFrame."
+train-0504,pandas.read_pickle,Load pickled pandas object (or any object) from file.
+train-0505,pandas.read_pickle,Load pickled pandas object (or any object) from file.
+train-0506,pandas.read_sas,Read SAS files stored as either XPORT or SAS7BDAT format files.
+train-0507,pandas.read_sas,Read SAS files stored as either XPORT or SAS7BDAT format files.
+train-0508,pandas.read_spss,"Load an SPSS file from the file path, returning a DataFrame."
+train-0509,pandas.read_spss,"Load an SPSS file from the file path, returning a DataFrame."
+train-0510,pandas.read_stata,Read Stata file into DataFrame.
+train-0511,pandas.read_stata,Read Stata file into DataFrame.
+train-0512,pandas.read_xml,Read XML document into a pandas.DataFrame object.
+train-0513,pandas.read_xml,Read XML document into a pandas.DataFrame object.
+train-0514,pandas.set_eng_float_format,Format float representation in DataFrame with SI notation.
+train-0515,pandas.set_eng_float_format,Format float representation in DataFrame with SI notation.
+train-0516,pandas.show_versions,"Provide useful information, important for bug reports."
+train-0517,pandas.show_versions,"Provide useful information, important for bug reports."
+train-0518,pandas.test,Run the pandas test suite using pytest.
+train-0519,pandas.test,Run the pandas test suite using pytest.
